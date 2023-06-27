@@ -1,1 +1,0 @@
-Project documentation moved to the website: http://redash.io/configuration/datasources.html

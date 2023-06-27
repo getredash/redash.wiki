@@ -1,7 +1,5 @@
-## Important note
+This wiki has been (re)enabled on 27th June 2023.
 
-This wiki has been re-enabled on 27th June 2023.
+Feel free to use it as a place to put Redash related info, development tips and notes, and in-progress documentation as needed.
 
-There's a whole lot of old, very outdated content here already.
-
-So if you're looking at a page on the wiki here, check the date it was last changed before believing it'll apply to modern versions of Redash. :wink:
+We'll likely migrate more user-facing info to the [Redash knowledge base](https://redash.io/help/) over time, but this wiki should be good enough for notes and similar as-is. :smile:

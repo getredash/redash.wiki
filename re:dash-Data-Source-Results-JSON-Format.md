@@ -1,1 +1,0 @@
-Documentation moved to the website: http://redash.io/architecture/results_format.html

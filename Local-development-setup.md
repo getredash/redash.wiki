@@ -141,6 +141,10 @@ $ source ~/redashvenv1/bin/activate
 This starts the Redash docker containers, then runs the Python based unit tests against them.
 
 ### bash
+
+Starts an interactive bash shell, connected to the docker container running the main Redash server.
+
+
 ### build
 
 Compiles the Redash front end web interface.
@@ -173,14 +177,34 @@ This runs the javascript unit tests for the front end.
 
 ### lint
 
-Runs the flake8 lint tests on the Python backend source code, then runs the (Python) backend and (Javascript) front end unit tests.
+This runs the Python flake8 lint testing script in [bin/flake8_tests.sh](https://github.com/getredash/redash/blob/master/bin/flake8_tests.sh)
 
 
 ### redis-cli
+
+Starts an interactive session of the redis CLI with the local Redash Redis container.
+
+
 ### start
+
+Starts up the local front end web server.  Useful if you want to do local frontend development, while still having the Redash backend running in docker containers.
+
+
 ### test
+
+Runs the lint tests on the Python backend source code, then runs the (Python) backend and (Javascript) front end unit tests.
+
+
 ### test_db
+
+This creates the test databases in the local (Redash) PostgreSQL container.
+
+
 ### tests
+
+Seems to be pretty much the same as `make test`.  Needs more investigation.
+
+
 ### up
 
 Starts all of the Redash docker containers.  By default it's listening on http://localhost:5001, waiting for the user to run through the initial configuration details.
@@ -188,6 +212,7 @@ Starts all of the Redash docker containers.  By default it's listening on http:/
 
 ### watch
 
+TBD
 
 ## TODO - Add descriptions and info for the yarn stuff (eg frontend, yarn scripts)
 

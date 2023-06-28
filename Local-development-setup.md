@@ -123,8 +123,24 @@ The Redash web interface should also be available at http://localhost:5001, read
 ![image](https://github.com/getredash/redash/assets/406299/9c64fab5-9188-44a1-ab4c-62c19833d9cd)
 
 
-
 ## TODO - Add descriptions and info for all the other make commands
+
+### backend-unit-tests
+### bash
+### build
+### clean
+### compose_build
+### create_database
+### down
+### frontend-unit-tests
+### lint
+### redis-cli
+### start
+### test
+### test_db
+### tests
+### up
+### watch
 
 ## TODO - Add descriptions and info for the yarn stuff (eg frontend, yarn scripts)
 

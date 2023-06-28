@@ -61,8 +61,7 @@ $ yarn
 
 ```
 $ echo "REDASH_COOKIE_SECRET=$(pwgen -1s 32)
-REDASH_SECRET_KEY=$(pwgen -1s 32)
-REDASH_RATELIMIT_ENABLED=false" >> .env
+REDASH_SECRET_KEY=$(pwgen -1s 32)" >> .env
 ```
 
 # Compile and build

@@ -6,6 +6,21 @@ Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (wh
 
 # Set up the prerequisites
 
+## Install needed packages
+
+```
+$ sudo apt install build-essential curl docker.io docker-compose pwgen
+```
+
+## Add your user to the "docker" group
+
+```
+$ sudo usermod -aG docker $USER
+```
+
+You'll need to log out of your desktop, then back in again, for the group change to become effective
+
+
 ## Clone the Redash source code
 
 ```
@@ -18,6 +33,8 @@ $ cd redash
 ```
 $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 ```
+
+Then close and re-open your terminal window, so `nvm` is available
 
 ## Install NodeJS version 16
 
@@ -41,16 +58,18 @@ $ nvm list
 $ npm install --global yarn@1.22.19
 ```
 
-
-## Install Docker
-
-```
-$ sudo apt install docker.io
-```
-
 # Compile and build things
 
-## Build local redash Docker image
+## Generate a local .env file
+
+```
+$ echo "COOKIE_SECRET=$(pwgen -1s 32)
+SECRET_KEY=$(pwgen -1s 32)
+REDASH_DATABASE_URL=postgresql://postgres@postgres/postgres
+REDASH_RATELIMIT_ENABLED=false" >> .env
+```
+
+## Build local redash Docker imeage
 
 ```
 $ make compose_build

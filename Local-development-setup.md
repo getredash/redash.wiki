@@ -126,21 +126,57 @@ The Redash web interface should also be available at http://localhost:5001, read
 ## TODO - Add descriptions and info for all the other make commands
 
 ### backend-unit-tests
+
+This starts the Redash docker containers, then runs the Python based unit tests against them.
+
 ### bash
 ### build
+
+Compiles the Redash front end web interface.
+
+
 ### clean
+
+Shuts down the running Redash docker containers, then removes them.
+
+
 ### compose_build
+
+Builds the Redash Docker containers.  Needs the front end compiled first, otherwise the resulting Docker container will be missing most of the web interface pieces.
+
+
 ### create_database
+
+Starts the PostgreSQL database container, then initialises the Redash database inside it ready for first use.
+
+
 ### down
+
+Shuts down the running Redash docker containers.
+
+
 ### frontend-unit-tests
+
+This runs the javascript unit tests for the front end.
+
+
 ### lint
+
+Runs the flake8 lint tests on the Python backend source code, then runs the (Python) backend and (Javascript) front end unit tests.
+
+
 ### redis-cli
 ### start
 ### test
 ### test_db
 ### tests
 ### up
+
+Starts all of the Redash docker containers.  By default it's listening on http://localhost:5001, waiting for the user to run through the initial configuration details.
+
+
 ### watch
+
 
 ## TODO - Add descriptions and info for the yarn stuff (eg frontend, yarn scripts)
 

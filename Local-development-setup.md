@@ -105,8 +105,30 @@ $ make create_database
 $ make up
 ```
 
+The `docker-compose ps` command should show all of the docker pieces
+are running:
+
+```
+$ docker-compose ps
+       Name                     Command                  State                                  Ports                            
+---------------------------------------------------------------------------------------------------------------------------------
+redash_email_1       bin/maildev                      Up (healthy)   1025/tcp, 1080/tcp, 0.0.0.0:1080->80/tcp,:::1080->80/tcp    
+redash_postgres_1    docker-entrypoint.sh postg ...   Up             0.0.0.0:15432->5432/tcp,:::15432->5432/tcp                  
+redash_redis_1       docker-entrypoint.sh redis ...   Up             6379/tcp                                                    
+redash_scheduler_1   /app/bin/docker-entrypoint ...   Up             5000/tcp                                                    
+redash_server_1      /app/bin/docker-entrypoint ...   Up             0.0.0.0:5001->5000/tcp,:::5001->5000/tcp,                   
+                                                                     0.0.0.0:5678->5678/tcp,:::5678->5678/tcp                    
+redash_worker_1      /app/bin/docker-entrypoint ...   Up             5000/tcp
+```
+
+The Redash web interface should also be available at https://localhost:5001, ready to be configured:
+
+![image](https://github.com/getredash/redash/assets/406299/9c64fab5-9188-44a1-ab4c-62c19833d9cd)
+
+
+
 ## TODO - Add descriptions and info for all the other make commands
 
-## TODO - Add descriptions and info the yarn stuff (eg frontend)
+## TODO - Add descriptions and info for the yarn stuff (eg frontend, yarn scripts)
 
 ## TODO - Add test setup info (Cypress, etc)

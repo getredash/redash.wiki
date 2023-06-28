@@ -65,11 +65,22 @@ $ npm install --global yarn@1.22.19
 ```
 $ echo "REDASH_COOKIE_SECRET=$(pwgen -1s 32)
 REDASH_SECRET_KEY=$(pwgen -1s 32)
-REDASH_DATABASE_URL=postgresql://postgres@postgres/postgres
 REDASH_RATELIMIT_ENABLED=false" >> .env
 ```
 
-## Build local redash Docker imeage
+## Install the NodeJS dependencies
+
+```
+$ yarn
+```
+
+## Build the Redash front end
+
+```
+$ make build
+```
+
+## Build local redash Docker image
 
 ```
 $ make compose_build

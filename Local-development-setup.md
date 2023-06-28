@@ -18,9 +18,6 @@ $ sudo apt install build-essential curl docker.io docker-compose pwgen
 $ sudo usermod -aG docker $USER
 ```
 
-You'll need to log out of your desktop, then back in again, for the group change to become effective
-
-
 ## Clone the Redash source code
 
 ```
@@ -34,7 +31,8 @@ $ cd redash
 $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 ```
 
-Then close and re-open your terminal window, so `nvm` is available
+Now log out of your desktop, then back in again, for the group change to become effective and nvm to be available
+
 
 ## Install NodeJS version 16
 
@@ -121,7 +119,7 @@ redash_server_1      /app/bin/docker-entrypoint ...   Up             0.0.0.0:500
 redash_worker_1      /app/bin/docker-entrypoint ...   Up             5000/tcp
 ```
 
-The Redash web interface should also be available at https://localhost:5001, ready to be configured:
+The Redash web interface should also be available at http://localhost:5001, ready to be configured:
 
 ![image](https://github.com/getredash/redash/assets/406299/9c64fab5-9188-44a1-ab4c-62c19833d9cd)
 

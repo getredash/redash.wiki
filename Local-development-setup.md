@@ -58,7 +58,7 @@ $ nvm list
 $ npm install --global yarn@1.22.19
 ```
 
-# Compile and build things
+# Compile and build
 
 ## Generate a local .env file
 

@@ -52,15 +52,14 @@ Confirm version 16 of NodeJS is active:
 $ nvm list
 ```
 
-## Install Yarn 1.x
+## Install Yarn 1.x and the NodeJS dependencies
 
 ```
 $ npm install --global yarn@1.22.19
+$ yarn
 ```
 
-# Compile and build
-
-## Generate a local .env file
+## Generate your local environment variables file
 
 ```
 $ echo "REDASH_COOKIE_SECRET=$(pwgen -1s 32)
@@ -68,11 +67,7 @@ REDASH_SECRET_KEY=$(pwgen -1s 32)
 REDASH_RATELIMIT_ENABLED=false" >> .env
 ```
 
-## Install the NodeJS dependencies
-
-```
-$ yarn
-```
+# Compile and build
 
 ## Build the Redash front end
 
@@ -80,7 +75,7 @@ $ yarn
 $ make build
 ```
 
-## Build local redash Docker image
+## Build local Redash Docker image
 
 ```
 $ make compose_build
@@ -103,7 +98,7 @@ redash_server      latest    85bc2dc57801   2 minutes ago   1.38GB
 redash_worker      latest    85bc2dc57801   2 minutes ago   1.38GB
 ```
 
-# Start Redash locally, using the docker image you just built
+# Start Redash locally, using the docker images you just built
 
 ```
 $ make start

@@ -63,8 +63,8 @@ $ npm install --global yarn@1.22.19
 ## Generate a local .env file
 
 ```
-$ echo "COOKIE_SECRET=$(pwgen -1s 32)
-SECRET_KEY=$(pwgen -1s 32)
+$ echo "REDASH_COOKIE_SECRET=$(pwgen -1s 32)
+REDASH_SECRET_KEY=$(pwgen -1s 32)
 REDASH_DATABASE_URL=postgresql://postgres@postgres/postgres
 REDASH_RATELIMIT_ENABLED=false" >> .env
 ```
@@ -92,6 +92,12 @@ redash_server      latest    85bc2dc57801   2 minutes ago   1.38GB
 redash_worker      latest    85bc2dc57801   2 minutes ago   1.38GB
 ```
 
+# Start Redash locally, using the docker image you just built
+
+```
+$ make create_database
+$ make up
+```
 
 ## TODO - Add descriptions and info for all the other make commands
 

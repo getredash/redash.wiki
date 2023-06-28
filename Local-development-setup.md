@@ -123,6 +123,17 @@ The Redash web interface should also be available at http://localhost:5001, read
 ![image](https://github.com/getredash/redash/assets/406299/9c64fab5-9188-44a1-ab4c-62c19833d9cd)
 
 
+# Set up Python for local backend development
+
+This creates a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system
+
+```
+$ sudo apt install python3-venv
+$ python3 -m venv ~/redashvenv1
+$ source ~/redashvenv1/bin/activate
+(redashvenv1) $ pip install flake8
+```
+
 ## TODO - Add descriptions and info for all the other make commands
 
 ### backend-unit-tests

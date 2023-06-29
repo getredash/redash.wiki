@@ -66,6 +66,9 @@ REDASH_SECRET_KEY=$(pwgen -1s 32)" >> .env
 
 # Compile and build
 
+Redash uses [GNU Make](https://www.gnu.org/software/make/) to run things, so if you're not sure about something it's often a good idea to take a look over the [Makefile](https://github.com/getredash/redash/blob/master/Makefile) which can help. :smile:
+
+
 ## Build the Redash front end
 
 ```

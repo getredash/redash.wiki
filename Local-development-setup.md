@@ -134,7 +134,7 @@ This creates a Python virtual environment, for safely installing Python librarie
 $ sudo apt -y install python3-venv
 $ python3 -m venv ~/redashvenv1
 $ source ~/redashvenv1/bin/activate
-(redashvenv1) $ pip install flake8
+(redashvenv1) $ pip install flake8 wheel
 ```
 
 ## TODO - Add test setup info (Cypress, etc)

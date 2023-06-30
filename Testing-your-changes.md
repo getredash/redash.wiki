@@ -67,4 +67,38 @@ Again, this will likely show several things passing, and possible some warnings.
 
 ## Comprehensive E2E testing (Cypress)
 
-TODO
+We use Cypress version 5.3.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
+
+When we previously ran the `yarn` command during the earlier setup process, it would have installed the cli based Cypress pieces but not the Cypress GUI.  The Cypress GUI can be useful in development, so lets install that now:
+
+```
+$ ./node_modules/cypress/bin/cypress install
+```
+
+Before we start the Cypress GUI we need to start Redash in the background with the test database:
+
+```
+$ make up test_db
+```
+
+Note that occasionally the `test_db` step there will fail with a PostgreSQL error of some sort (varies which exactly).  eg:
+
+```
+docker-compose exec postgres sh -c 'psql -U postgres -c "drop database if exists tests;" && psql -U postgres -c "create database tests;"'
+psql: could not connect to server: No such file or directory
+        Is the server running locally and accepting
+        connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
+make: *** [Makefile:11: test_db] Error 2
+```
+
+When that happens, just run `make test_db` again, and this attempt should work fine.
+
+With that done, we can launch the Cypress GUI:
+
+```
+$ ./node_modules/cypress/bin/cypress open
+```
+
+It should look like this:
+
+![image](https://github.com/getredash/redash/assets/406299/267c8d32-4b2d-480c-a700-1245a0bff19f)

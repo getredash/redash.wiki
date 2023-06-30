@@ -83,3 +83,5 @@ Starts all of the Redash docker containers.  By default it's listening on http:/
 
 
 ## `make watch`
+
+Used when doing frontend development.  This compiles the front end and runs it locally, but also actively watches for changes in the front end files which are then automatically recompiled.

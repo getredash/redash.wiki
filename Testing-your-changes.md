@@ -75,30 +75,27 @@ When we previously ran the `yarn` command during the earlier setup process, it w
 $ ./node_modules/cypress/bin/cypress install
 ```
 
-Before we start the Cypress GUI we need to start Redash in the background with the test database:
+Before we start the Cypress GUI we need to start Redash in the background with things setup for testing:
 
 ```
-$ make up test_db
+$ yarn cypress build
+$ yarn cypress start
 ```
-
-Note that occasionally the `test_db` step there will fail with a PostgreSQL error of some sort (varies which exactly).  eg:
-
-```
-docker-compose exec postgres sh -c 'psql -U postgres -c "drop database if exists tests;" && psql -U postgres -c "create database tests;"'
-psql: could not connect to server: No such file or directory
-        Is the server running locally and accepting
-        connections on Unix domain socket "/var/run/postgresql/.s.PGSQL.5432"?
-make: *** [Makefile:11: test_db] Error 2
-```
-
-When that happens, just run `make test_db` again, and this attempt should work fine.
 
 With that done, we can launch the Cypress GUI:
 
 ```
-$ ./node_modules/cypress/bin/cypress open
+$ yarn cypress open > /dev/null 2>&1 &
 ```
 
 It should look like this:
 
 ![image](https://github.com/getredash/redash/assets/406299/267c8d32-4b2d-480c-a700-1245a0bff19f)
+
+To run the entire E2E test suite, click the "Run all specs" button on the right hand side.
+
+If you just want to run an individual test file (eg for debugging purposes), then select it in the list.  When you click on it, Cypress will open a new window to run just that one.  You can pause it, and also view the state of the in-built browser at any point in time during the run.
+
+For debugging purposes, it is often useful to open the Developer Tools -> Console.  A lot of useful debugging information is displayed there.
+
+![image](https://github.com/getredash/redash/assets/406299/0b7c1dbb-0a39-4ec7-8dc8-a3061fe8e0d2)

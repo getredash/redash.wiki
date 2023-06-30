@@ -75,14 +75,22 @@ When we previously ran the `yarn` command during the earlier setup process, it w
 $ ./node_modules/cypress/bin/cypress install
 ```
 
-Before we start the Cypress GUI we need to start Redash in the background with things setup for testing:
+Before we start the Cypress GUI, or run the Cypress tests via cli, we need to start Redash in the background with things setup for testing:
 
 ```
 $ yarn cypress build
 $ yarn cypress start
 ```
 
-With that done, we can launch the Cypress GUI:
+With that done, we can launch the Cypress GUI, or run the Cypress tests via the cli (a bit more reliable).
+
+To run the tests via the cli, use this:
+
+```
+$ yarn cypress run
+```
+
+Alternatively, to start the Cypress GUI use this:
 
 ```
 $ yarn cypress open > /dev/null 2>&1 &

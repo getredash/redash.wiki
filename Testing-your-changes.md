@@ -4,7 +4,7 @@ There are several groups of tests you can run on the Redash code.  Any code that
 * Unit tests - Fairly quick testing of functions in the code.  Helps catch problems without needing to run the time consuming full End-to-End (E2E) tests
 * E2E tests - This runs the entire application locally in docker containers, doing all the needed (test) setup, then runs a fairly comprehensive test suite on the whole thing.  Can take about 1/2 an hour to run, depending on the hardware its running on
 
-The Lint and Unit tests both have a backend (Python) and front end (javascript / typescript) tests available.  The E2E tests only has one option, as it tests both the front and back end at the same time.
+The Lint and Unit tests both have backend (Python) and front end (javascript / typescript) tests available.  The E2E tests only has one option, as it tests both the front and back end at the same time.
 
 
 ## Quick testing

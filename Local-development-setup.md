@@ -137,4 +137,4 @@ $ source ~/redashvenv1/bin/activate
 (redashvenv1) $ pip install flake8 wheel
 ```
 
-## Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)
+# Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)

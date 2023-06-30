@@ -18,13 +18,6 @@ $ sudo apt -y install build-essential curl docker.io docker-compose pwgen
 $ sudo usermod -aG docker $USER
 ```
 
-## Clone the Redash source code
-
-```
-$ git clone https://github.com/getredash/redash
-$ cd redash
-```
-
 ## Install Node Version Manager
 
 ```
@@ -50,10 +43,17 @@ Confirm version 16 of NodeJS is active:
 $ nvm list
 ```
 
-## Install Yarn 1.x and the NodeJS dependencies
+## Install Yarn 1.x
 
 ```
 $ npm install --global yarn@1.22.19
+```
+
+## Clone the Redash source code and install the NodeJS dependencies
+
+```
+$ git clone https://github.com/getredash/redash
+$ cd redash
 $ yarn
 ```
 

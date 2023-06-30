@@ -9,6 +9,7 @@ We'll likely migrate more user-facing info to the [Redash knowledge base](https:
 ### For developers
 
 * [Local development setup](https://github.com/getredash/redash/wiki/Local-development-setup) - How to set up an Ubuntu 20.04 desktop, for Redash development purposes
+* [Testing your changes](https://github.com/getredash/redash/wiki/Testing-your-changes) - Follows on from the local dev setup page, explaining how the Redash tests work and how to run them
 * [The list of our Redash "make" commands](https://github.com/getredash/redash/wiki/The-list-of-Redash-make-commands) - These are used to drive the Redash build and and test processes
 
 ### Other

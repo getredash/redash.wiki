@@ -1,6 +1,6 @@
 # Testing your changes
 
-There are several groups of tests you can run on your code.  Any code that is submitted via a PR will need to pass all of them before it is merged into our `master` branch.
+There are several groups of tests you can run on the Redash code.  Any code that is submitted via a PR will need to pass all of them before it is merged into our `master` branch.
 
 * Lint tests - very quick testing of the layout and structure of your code.  Helps to ensure consistency through the code base
 * Unit tests - Fairly quick testing of functions in the code.  Helps catch problems without needing to run the time consuming full End-to-Ene (E2E) tests

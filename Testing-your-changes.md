@@ -64,20 +64,20 @@ Ran all test suites.
 Done in 6.23s.
 ```
 
-Again, this will likely show several things passing, and possible some warnings.  There should be no errors though.
+Again, this will likely show several things passing, and possibly some warnings.  There should be no errors though.
 
 
 ## Comprehensive E2E testing (Cypress)
 
 We use Cypress version 5.3.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
 
-When we previously ran the `yarn` command during the earlier setup process, it would have installed the cli based Cypress pieces but not the Cypress GUI.  The Cypress GUI can be useful in development, so lets install that now:
+When we previously ran the `yarn` command during the earlier setup process, it would have installed the Cypress command line interface (cli) but not the (optional) Cypress GUI.  The Cypress GUI can be useful in development, so install that now:
 
 ```
 $ ./node_modules/cypress/bin/cypress install
 ```
 
-Before we start the Cypress GUI, or run the Cypress tests via cli, we need to start Redash in the background with things setup for testing:
+Before we run commands in Cypress (either GUI or cli), we need to start Redash in the background with things set up for testing:
 
 ```
 $ yarn cypress build

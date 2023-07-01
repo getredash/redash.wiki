@@ -117,5 +117,5 @@ After the Cypress tests have completed, the docker containers it was using are s
 To shut them down, use this:
 
 ```
-$ yarn cypress down
+$ yarn cypress stop
 ```

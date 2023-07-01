@@ -85,53 +85,32 @@ just to see how it goes.  Compile options being used so far:
 # make install
 ```
 
-Then, initialise the PG 15 data dir:
+Lets set up timezones and collation, then do the initdb:
 
 ```
+# apk update
+# apk add musl-locales tzdata
+# cp /usr/share/zoneinfo/US/Eastern /etc/localtime
+# echo "US/Eastern" > /etc/timezone
 # su - postgres
-$ EXPORT PATH=/usr/local/pg15/bin:$PATH
-$ initdb /var/lib/postgresql/data-pg15
-The files belonging to this database system will be owned by user "postgres".
-This user must also own the server process.
-
-The database cluster will be initialized with this locale configuration:
-  provider:    libc
-  LC_COLLATE:  C
-  LC_CTYPE:    C.UTF-8
-  LC_MESSAGES: C
-  LC_MONETARY: C
-  LC_NUMERIC:  C
-  LC_TIME:     C
+$ export PATH=/usr/local/pg15/bin/:$PATH
+$ rm -rf /var/lib/postgresql/data-pg15
+$ export TZ=US/Eastern
+$ export LANG=en_US.utf8
+$ export LANGUAGE=en_US.utf8
+$ export LC_ALL=en_US.utf8
+$ /usr/local/pg15/bin/initdb /var/lib/postgresql/data-pg15
+...
+The database cluster will be initialized with locale "en_US.utf8".
 The default database encoding has accordingly been set to "UTF8".
 The default text search configuration will be set to "english".
-
-Data page checksums are disabled.
-
-creating directory /var/lib/postgresql/data-pg15 ... ok
-creating subdirectories ... ok
-selecting dynamic shared memory implementation ... posix
-selecting default max_connections ... 100
-selecting default shared_buffers ... 128MB
-selecting default time zone ... UTC
-creating configuration files ... ok
-running bootstrap script ... ok
-performing post-bootstrap initialization ... sh: locale: not found
-2023-07-01 18:34:08.395 UTC [33025] WARNING:  no usable system locales were found
-ok
-syncing data to disk ... ok
-
-initdb: warning: enabling "trust" authentication for local connections
-initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
-
-Success. You can now start the database server using:
-
-    pg_ctl -D /var/lib/postgresql/data-pg15 -l logfile start
+...
 ```
 
-Then, run pg_upgrade:
+Lets try the pg_upgrade:
 
 ```
-$ pg_upgrade -d /var/lib/postgresql/data -D /var/lib/postgresql/data-pg15 -b /usr/local/bin -B /usr/local/pg15/bin
+$ /usr/local/pg15/bin/pg_upgrade -d /var/lib/postgresql/data -D /var/lib/postgresql/data-pg15 -b /usr/local/bin -B /usr/local/pg15/bin
 Performing Consistency Checks
 -----------------------------
 Checking cluster versions                                   ok
@@ -151,9 +130,48 @@ Checking for roles starting with "pg_"                      ok
 Creating dump of global objects                             ok
 Creating dump of database schemas                           
                                                             ok
+Checking for presence of required libraries                 ok
+Checking database user is the install user                  ok
+Checking for prepared transactions                          ok
+Checking for new cluster tablespace directories             ok
 
-lc_collate values for database "template1" do not match:  old "en_US.utf8", new "C"
-Failure, exiting
+If pg_upgrade fails after this point, you must re-initdb the
+new cluster before continuing.
+
+Performing Upgrade
+------------------
+Analyzing all rows in the new cluster                       ok
+Freezing all rows in the new cluster                        ok
+Deleting files from new pg_xact                             ok
+Copying old pg_clog to new server                           ok
+Setting oldest XID for new cluster                          ok
+Setting next transaction ID and epoch for new cluster       ok
+Deleting files from new pg_multixact/offsets                ok
+Copying old pg_multixact/offsets to new server              ok
+Deleting files from new pg_multixact/members                ok
+Copying old pg_multixact/members to new server              ok
+Setting next multixact ID and offset for new cluster        ok
+Resetting WAL archives                                      ok
+Setting frozenxid and minmxid counters in new cluster       ok
+Restoring global objects in the new cluster                 ok
+Restoring database schemas in the new cluster               
+                                                            ok
+Copying user relation files                                 
+                                                            ok
+Setting next OID for new cluster                            ok
+Sync data directory to disk                                 ok
+Creating script to delete old cluster                       ok
+Checking for hash indexes                                   ok
+Checking for extension updates                              ok
+
+Upgrade Complete
+----------------
+Optimizer statistics are not transferred by pg_upgrade.
+Once you start the new server, consider running:
+    /usr/local/pg15/bin/vacuumdb --all --analyze-in-stages
+
+Running this script will delete the old cluster's data files:
+    ./delete_old_cluster.sh
 ```
 
-Hmmm.  Clearly need to get the initdb to do the locales properly.  Need sleep atm now though instead.
+That part worked. :)

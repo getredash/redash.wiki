@@ -9,7 +9,7 @@ There are several groups of tests you can run on the Redash code.  Any code that
 The Lint and Unit tests both have backend (Python) and front end (javascript / typescript) tests available.  The E2E tests only has one option, as it tests both the front and back end at the same time.
 
 
-## Quick testing
+# Quick testing
 
 It's fairly quick and easy to run both the lint and unit tests together.
 
@@ -67,7 +67,7 @@ Done in 6.23s.
 Again, this will likely show several things passing, and possibly some warnings.  There should be no errors though.
 
 
-## Comprehensive E2E testing (Cypress)
+# Comprehensive E2E testing (Cypress)
 
 We use Cypress version 5.3.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
 
@@ -80,6 +80,8 @@ $ yarn cypress start
 
 With that done, we can launch the Cypress GUI, or run the Cypress tests via the cli (a bit more reliable).
 
+## Cypress CLI
+
 To run the tests via the cli, use this:
 
 ```
@@ -88,7 +90,7 @@ $ yarn cypress run
 
 That will automatically run the full Cypress E2E tests, displaying progress as it goes.  It generally takes around 1/2 an hour to run.
 
-### Cypress GUI
+## Cypress GUI
 
 Alternatively, you can start the Cypress GUI using this command:
 
@@ -107,3 +109,13 @@ If you just want to run an individual test file (eg for debugging purposes), the
 For debugging purposes, it is often useful to open the Developer Tools -> Console.  A lot of useful debugging information is displayed there.
 
 ![image](https://github.com/getredash/redash/assets/406299/0b7c1dbb-0a39-4ec7-8dc8-a3061fe8e0d2)
+
+# After testing
+
+After the Cypress tests have completed, the docker containers it was using are still running.
+
+To shut them down, use this:
+
+```
+$ yarn cypress down
+```

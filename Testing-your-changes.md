@@ -24,7 +24,7 @@ pip 20.0.2 from /home/jc/redashvenv2/lib/python3.8/site-packages/pip (python 3.8
 [lots of extra stuff here]
 ```
 
-The Python lint tests (flake) generally show a *lot* of very verbose output.  We should probably fix most of them some day... :grin:
+The Python lint tests (flake8) generally show a *lot* of very verbose output.  We should probably fix most of them some day... :grin:
 
 In that same `make test` run, after the flake8 Python linting it will run the Python backend unit tests:
 

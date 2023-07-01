@@ -181,3 +181,11 @@ After updating the PG 15 postgresql.conf to listen on all network interfaces, an
 ---
 
 Reading further stuff online, `build-base` might be the better package to grab for the Alpine compiling pieces instead of `alpine-sdk`.  TBD.
+
+---
+
+This is an interesting idea for simply combining the PG pieces of two Alpine images into a new Docker image:
+
+https://github.com/docker-library/postgres/issues/37#issuecomment-1131288227
+
+We might be able to use that for creating our own PG image, without having to spend a lot of time maintaining it afterwards.

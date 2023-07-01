@@ -9,7 +9,7 @@ Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (wh
 ## Install needed packages
 
 ```
-$ sudo apt -y install build-essential curl docker.io docker-compose pwgen
+$ sudo apt -y install build-essential curl docker.io docker-compose pwgen python3-venv
 ```
 
 ## Add your user to the "docker" group
@@ -131,7 +131,6 @@ The Redash web interface should also be available at http://localhost:5001, read
 This creates a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system
 
 ```
-$ sudo apt -y install python3-venv
 $ python3 -m venv ~/redashvenv1
 $ source ~/redashvenv1/bin/activate
 (redashvenv1) $ pip install flake8 wheel

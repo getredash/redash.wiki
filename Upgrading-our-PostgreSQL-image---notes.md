@@ -175,3 +175,7 @@ Running this script will delete the old cluster's data files:
 ```
 
 That part worked. :)
+
+---
+
+Reading further stuff online, `build-base` might be the better package to grab for the Alpine compiling pieces instead of `alpine-sdk`.  TBD.

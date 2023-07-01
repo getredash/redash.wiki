@@ -1,3 +1,5 @@
+# Previous step: [Local development setup](https://github.com/getredash/redash/wiki/Local-development-setup)
+
 There are several groups of tests you can run on the Redash code.  Any code that is submitted via a PR will need to pass all of them before it is merged into our `master` branch.
 
 * Lint tests - very quick testing of the layout and structure of your code.  Helps to ensure consistency through the code base

@@ -71,13 +71,7 @@ Again, this will likely show several things passing, and possibly some warnings.
 
 We use Cypress version 5.3.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
 
-When we previously ran the `yarn` command during the earlier setup process, it would have installed the Cypress command line interface (cli) but not the (optional) Cypress GUI.  The Cypress GUI can be useful in development, so install that now:
-
-```
-$ ./node_modules/cypress/bin/cypress install
-```
-
-Before we run commands in Cypress (either GUI or cli), we need to start Redash in the background with things set up for testing:
+Before we run commands in Cypress (whether GUI or cli), we need to start Redash in the background with things set up for testing:
 
 ```
 $ yarn cypress build
@@ -92,13 +86,17 @@ To run the tests via the cli, use this:
 $ yarn cypress run
 ```
 
-Alternatively, to start the Cypress GUI use this:
+That will automatically run the full Cypress E2E tests, displaying progress as it goes.  It generally takes around 1/2 an hour to run.
+
+### Cypress GUI
+
+Alternatively, you can start the Cypress GUI using this command:
 
 ```
 $ yarn cypress open > /dev/null 2>&1 &
 ```
 
-It should look like this:
+The GUI looks like this:
 
 ![image](https://github.com/getredash/redash/assets/406299/267c8d32-4b2d-480c-a700-1245a0bff19f)
 

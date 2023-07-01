@@ -176,6 +176,8 @@ Running this script will delete the old cluster's data files:
 
 That part worked. :)
 
+After updating the PG 15 postgresql.conf to listen on all network interfaces, and updating the pg_hba.conf to allow connections, the Redash worked after a simple `docker-compose up -d` for the rest of the services.
+
 ---
 
 Reading further stuff online, `build-base` might be the better package to grab for the Alpine compiling pieces instead of `alpine-sdk`.  TBD.

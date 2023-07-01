@@ -72,3 +72,88 @@ For Alpine images, there is an `alpine-sdk` package that can be
 added which easily adds the useful developer tools.  eg compiler,
 make, etc.  If we need to compile PG ourselves, that'd probably
 be the first package to install.
+
+---
+
+Experimenting with building PG 15.3 in the PG 9.5-alpine container,
+just to see how it goes.  Compile options being used so far:
+
+```
+# apk add alpine-sdk linux-headers readline-dev zlib-dev
+# ./configure --prefix=/usr/local/pg15
+# make -j4              # takes about 1.5 mins to compile
+# make install
+```
+
+Then, initialise the PG 15 data dir:
+
+```
+# su - postgres
+$ EXPORT PATH=/usr/local/pg15/bin:$PATH
+$ initdb /var/lib/postgresql/data-pg15
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with this locale configuration:
+  provider:    libc
+  LC_COLLATE:  C
+  LC_CTYPE:    C.UTF-8
+  LC_MESSAGES: C
+  LC_MONETARY: C
+  LC_NUMERIC:  C
+  LC_TIME:     C
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+creating directory /var/lib/postgresql/data-pg15 ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default max_connections ... 100
+selecting default shared_buffers ... 128MB
+selecting default time zone ... UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... sh: locale: not found
+2023-07-01 18:34:08.395 UTC [33025] WARNING:  no usable system locales were found
+ok
+syncing data to disk ... ok
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/data-pg15 -l logfile start
+```
+
+Then, run pg_upgrade:
+
+```
+$ pg_upgrade -d /var/lib/postgresql/data -D /var/lib/postgresql/data-pg15 -b /usr/local/bin -B /usr/local/pg15/bin
+Performing Consistency Checks
+-----------------------------
+Checking cluster versions                                   ok
+Checking database user is the install user                  ok
+Checking database connection settings                       ok
+Checking for prepared transactions                          ok
+Checking for system-defined composite types in user tables  ok
+Checking for reg* data types in user tables                 ok
+Checking for contrib/isn with bigint-passing mismatch       ok
+Checking for user-defined encoding conversions              ok
+Checking for user-defined postfix operators                 ok
+Checking for incompatible polymorphic functions             ok
+Checking for tables WITH OIDS                               ok
+Checking for invalid "sql_identifier" user columns          ok
+Checking for invalid "unknown" user columns                 ok
+Checking for roles starting with "pg_"                      ok
+Creating dump of global objects                             ok
+Creating dump of database schemas                           
+                                                            ok
+
+lc_collate values for database "template1" do not match:  old "en_US.utf8", new "C"
+Failure, exiting
+```
+
+Hmmm.  Clearly need to get the initdb to do the locales properly.  Need sleep atm now though instead.

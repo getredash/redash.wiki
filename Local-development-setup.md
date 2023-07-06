@@ -9,7 +9,7 @@ Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (wh
 ## Install needed packages
 
 ```
-$ sudo apt -y install build-essential curl docker.io docker-compose pwgen python3-venv
+$ sudo apt -y install build-essential curl docker.io docker-compose pwgen python3-venv xvfb
 ```
 
 ## Add your user to the "docker" group

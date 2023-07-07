@@ -131,8 +131,8 @@ The Redash web interface should also be available at http://localhost:5001, read
 Install the Ubuntu packages needed by various data sources:
 
 ```
-$ sudo apt install -y --no-install-recommends default-libmysqlclient-dev freetds-dev libffi-dev libpq-dev libpython3.8-dev \
-       libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev python-dev unixodbc-dev xmlsec1
+$ sudo apt install -y --no-install-recommends default-libmysqlclient-dev freetds-dev libffi-dev libpq-dev \
+    libpython3.8-dev libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev python-dev unixodbc-dev xmlsec1
 ```
 
 Then create a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system:

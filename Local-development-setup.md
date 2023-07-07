@@ -128,12 +128,32 @@ The Redash web interface should also be available at http://localhost:5001, read
 
 # Set up Python for local backend development
 
-This creates a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system
+Install the Ubuntu packages needed by various data sources:
+
+```
+$ sudo apt install -y --no-install-recommends default-libmysqlclient-dev freetds-dev libffi-dev libpq-dev libpython3.8-dev \
+       libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev python-dev unixodbc-dev xmlsec1
+```
+
+Then create a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system:
 
 ```
 $ python3 -m venv ~/redashvenv1
 $ source ~/redashvenv1/bin/activate
-(redashvenv1) $ pip install flake8 wheel
+```
+
+When the Python virtual environment is active in your session, it changes the prompt to look like this:
+
+```
+(redashvenv1) $
+```
+
+With that done, install the rest of the Python dependencies:
+
+```
+(redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
+(redashvenv1) $ pip3 install --upgrade flake8 launchpadlib pip setuptools
+(redashvenv1) $ pip3 install -r requirements.txt -r requirements_dev.txt -r requirements_all_ds.txt
 ```
 
 # Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)

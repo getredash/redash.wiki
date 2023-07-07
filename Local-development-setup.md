@@ -4,6 +4,10 @@ This document is being written on an Ubuntu 20.04 (with KDE) desktop, so the ins
 
 Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (where it's needed).
 
+### Windows WSL2
+
+These instructions have been reported to work without any changes on Windows WSL2 (Ubuntu 20.04).
+
 # Set up the prerequisites
 
 ## Install needed packages

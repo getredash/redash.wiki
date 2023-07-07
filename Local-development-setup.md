@@ -6,7 +6,7 @@ Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (wh
 
 ### Windows WSL2
 
-These instructions have been reported to work without any changes on Windows WSL2 (Ubuntu 20.04).
+These instructions [have been reported to work](https://github.com/getredash/redash/issues/6151#issuecomment-1625661618) without any changes on Windows WSL2 (Ubuntu 20.04).
 
 # Set up the prerequisites
 

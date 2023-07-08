@@ -189,3 +189,10 @@ This is an interesting idea for simply combining the PG pieces of two Alpine ima
 https://github.com/docker-library/postgres/issues/37#issuecomment-1131288227
 
 We might be able to use that for creating our own PG image, without having to spend a lot of time maintaining it afterwards.
+
+---
+
+Initial working automatically upgrading PG docker image: https://github.com/justinclift/docker-pgautoupgrade
+
+* Need to figure out where we want that published on Docker Hub
+* It would be good use add `--link` support for the pg_upgrade step, which should be doable by making two subdirs under the mount point using those for the old/new conversion rather than the existing approach.

@@ -66,6 +66,14 @@ Done in 6.23s.
 
 Again, this will likely show several things passing, and possibly some warnings.  There should be no errors though.
 
+This quick test approach will leave a few Docker containers running which aren't useful for the next steps.
+
+So, you might as well shut them down before continuing.  This command does that:
+
+```
+$ make down
+```
+
 
 # Comprehensive E2E testing (Cypress)
 

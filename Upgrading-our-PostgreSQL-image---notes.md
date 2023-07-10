@@ -1,5 +1,6 @@
-These are just very rough notes for the moment, while investigating our
-moving to a newer (supported) version of PostgreSQL.
+NOTE - The below are rough notes from when we were working out how to upgrade the version of PostgreSQL we use.
+
+They're no longer needed, as we moved to an automatically-upgrading version of PostgreSQL in https://github.com/getredash/redash/commit/90cd27fa25889b18b28f08b36fa845682100e39c.
 
 ---
 

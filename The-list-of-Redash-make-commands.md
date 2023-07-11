@@ -42,6 +42,11 @@ Starts the PostgreSQL database container, then initialises the Redash database i
 Shuts down the running Redash docker containers.
 
 
+## `make env`
+
+This generates an .env file containing environment variables suitable for development Redash builds.
+
+
 ## `make frontend-unit-tests`
 
 This runs the javascript unit tests for the front end.

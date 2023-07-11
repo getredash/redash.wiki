@@ -161,4 +161,23 @@ With that done, install the rest of the Python dependencies:
 (redashvenv1) $ pip3 install -r requirements.txt -r requirements_dev.txt -r requirements_all_ds.txt
 ```
 
+# Configuring Pre-commit
+
+Before committing changes to github or raising a pull request, code needs to be checked for certain quality standards. 
+
+Running pre-commit hooks:
+
+```
+$ pre-commit run --all-files
+isort....................................................................Passed
+black....................................................................Passed
+```
+
+Enabling Pre-commit check before commit.
+
+```
+$ pre-commit install
+$ git commit -m 'Added xxx'
+```
+
 # Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)

@@ -165,7 +165,7 @@ With that done, install the rest of the Python dependencies:
 
 Before committing changes to github or raising a pull request, code needs to be checked for certain quality standards. 
 
-Running pre-commit hooks:
+Manually running pre-commit hooks:
 
 ```
 $ pre-commit run --all-files

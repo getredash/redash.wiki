@@ -63,9 +63,10 @@ $ yarn
 
 ## Generate your local environment variables file
 
+Generate the `.env` file containing (required) environment variables, suitable for development builds:
+
 ```
-$ echo "REDASH_COOKIE_SECRET=$(pwgen -1s 32)
-REDASH_SECRET_KEY=$(pwgen -1s 32)" >> .env
+$ make env
 ```
 
 # Compile and build

@@ -77,7 +77,7 @@ $ make down
 
 # Comprehensive E2E testing (Cypress)
 
-We use Cypress version 5.3.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
+We use Cypress version 5.6.0 (very old) for End to End (E2E) testing.  It mostly works ok, though can take a bit of time to get used to.
 
 Before we run commands in Cypress (whether GUI or cli), we need to start Redash in the background with things set up for testing:
 

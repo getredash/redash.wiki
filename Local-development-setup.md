@@ -130,6 +130,11 @@ The Redash web interface should also be available at http://localhost:5001, read
 
 ![image](https://github.com/getredash/redash/assets/406299/9c64fab5-9188-44a1-ab4c-62c19833d9cd)
 
+Once you've finished confirming everything works the way you want, then shut down the containers with:
+
+```
+$ make down
+```
 
 # Set up Python for local backend development
 

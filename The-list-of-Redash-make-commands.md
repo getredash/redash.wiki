@@ -47,6 +47,11 @@ Shuts down the running Redash docker containers.
 This generates an .env file containing environment variables suitable for development Redash builds.
 
 
+### `make format`
+
+This formats the source code so it will pass our backend lint test in CI.
+
+
 ## `make frontend-unit-tests`
 
 This runs the javascript unit tests for the front end.

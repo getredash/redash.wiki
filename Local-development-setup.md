@@ -168,12 +168,10 @@ With that done, install the rest of the Python dependencies:
 
 # Configuring Pre-commit
 
-Before committing changes to github or raising a pull request, code needs to be checked for certain quality standards. 
-
-Manually running pre-commit hooks:
+Before committing changes to GitHub or creating a pull request, the source code needs to be checked and formatted for certain quality standards:
 
 ```
-$ pre-commit run --all-files
+$ make format
 isort....................................................................Passed
 black....................................................................Passed
 ```

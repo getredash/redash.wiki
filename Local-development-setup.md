@@ -171,7 +171,7 @@ With that done, install the rest of the Python dependencies:
 Before committing changes to GitHub or creating a pull request, the source code needs to be checked and formatted for certain quality standards:
 
 ```
-$ make format
+(redashvenv1) $ make format
 isort....................................................................Passed
 black....................................................................Passed
 ```
@@ -179,8 +179,8 @@ black....................................................................Passed
 Enabling Pre-commit check before commit.
 
 ```
-$ pre-commit install
-$ git commit -m 'Added xxx'
+(redashvenv1) $ pre-commit install
+(redashvenv1) $ git commit -m 'Added xxx'
 ```
 
 # Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)

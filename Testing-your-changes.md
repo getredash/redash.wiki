@@ -108,15 +108,30 @@ $ yarn cypress open > /dev/null 2>&1 &
 
 The GUI looks like this:
 
-![image](https://github.com/getredash/redash/assets/406299/267c8d32-4b2d-480c-a700-1245a0bff19f)
+![image](https://github.com/getredash/redash/assets/406299/f291a4b9-e2f0-4b16-9166-f52cca6b75e7)
 
-To run the entire E2E test suite, click the "Run all specs" button on the right hand side.
+With this version of the GUI you can't run all of the tests at once, so it's more useful for debugging of individual tests that are failing for some reason.
 
-If you just want to run an individual test file (eg for debugging purposes), then select it in the list.  When you click on it, Cypress will open a new window to run just that one.  You can pause it, and also view the state of the in-built browser at any point in time during the run.
+So, the standard approach is to do a full run of the tests from the command line, and use the GUI for investigating test failures and developing new tests.
+
+To run an individual test file (eg for debugging purposes), then choose the `E2E Testing` option on the left hand side.
+
+The window will then update to a "Browser selection" dialog:
+
+![image](https://github.com/getredash/redash/assets/406299/120084fc-6e49-4b8b-af3b-34fcd8243475)
+
+We tend to use the Electron one by default, but testing in other browsers can be useful for compatibility purposes too.
+
+With a browser selected, click the `Start E2E Testing in Electron` button to open the Cypress test selection window:
+
+![image](https://github.com/getredash/redash/assets/406299/76bb5bf7-e80b-4402-acd4-4b0ed369e0f6)
+
+To run an individual test, select it in the list.  When you click on it, Cypress will open a new window to run just that one.  You can pause it, and also view the state of the in-built browser at any point in time during the run.
 
 For debugging purposes, it is often useful to open the Developer Tools -> Console.  A lot of useful debugging information is displayed there.
 
-![image](https://github.com/getredash/redash/assets/406299/0b7c1dbb-0a39-4ec7-8dc8-a3061fe8e0d2)
+![image](https://github.com/getredash/redash/assets/406299/bfa5c086-2e9e-4d5e-b473-100104acbc97)
+
 
 # After testing
 

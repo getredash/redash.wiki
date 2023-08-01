@@ -172,8 +172,10 @@ Before committing changes to GitHub or creating a pull request, the source code 
 
 ```
 (redashvenv1) $ make format
+pre-commit run --all-files
 isort....................................................................Passed
 black....................................................................Passed
+flake8...................................................................Passed
 ```
 
 Enabling Pre-commit check before commit.

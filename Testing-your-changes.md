@@ -66,6 +66,27 @@ Done in 6.23s.
 
 Again, this will likely show several things passing, and possibly some warnings.  There should be no errors though.
 
+Unit tests for the visualizations are run from the `viz-lib` directory:
+
+```
+$ (cd viz-lib; yarn test)
+yarn run v1.22.19
+$ jest
+ PASS  src/visualizations/chart/plotly/prepareData.test.ts
+ PASS  src/visualizations/chart/Editor/GeneralSettings.test.tsx
+[etc]
+ PASS  src/visualizations/chart/plotly/prepareLayout.test.ts
+ PASS  src/visualizations/chart/getChartData.test.ts
+
+Test Suites: 19 passed, 19 total
+Tests:       103 passed, 103 total
+Snapshots:   52 passed, 52 total
+Time:        9.474s
+Ran all test suites.
+Done in 10.72s.
+
+```
+
 This quick test approach will leave a few Docker containers running which aren't useful for the next steps.
 
 So, you might as well shut them down before continuing.  This command does that:

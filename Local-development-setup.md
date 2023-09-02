@@ -36,7 +36,7 @@ Now log out of your desktop, then back in again, for the group change to become 
 Yes, it's End Of Life.  But we need to use version 16 for now until we've updated some other stuff.
 
 ```
-$ nvm install --latest-npm --lts 16
+$ nvm install --lts 16
 $ nvm alias default 16
 $ nvm use 16
 ```

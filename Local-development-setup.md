@@ -1,6 +1,6 @@
 ## Requirements
 
-This document is being written on an Ubuntu 20.04 (with KDE) desktop, so the instructions may need some adjustment on other distributions (etc).
+This document is being written on an Ubuntu 20.04 desktop, so the instructions may need some adjustment on other distributions (etc).
 
 Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (where it's needed).
 
@@ -143,7 +143,7 @@ Install the Ubuntu packages needed by various data sources:
 
 ```
 $ sudo apt install -y --no-install-recommends default-libmysqlclient-dev freetds-dev libffi-dev libpq-dev \
-    libpython3.8-dev libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev python-dev unixodbc-dev xmlsec1
+    python3-dev libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev python-dev unixodbc-dev xmlsec1
 ```
 
 Then create a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system:

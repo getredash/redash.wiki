@@ -13,7 +13,8 @@ These instructions [have been reported to work](https://github.com/getredash/red
 ## Install needed packages
 
 ```
-$ sudo apt -y install build-essential curl docker.io docker-compose pwgen python3-venv xvfb
+$ sudo apt -y install docker.io=20.10.\*
+$ sudo apt -y install build-essential curl docker-compose pwgen python3-venv xvfb
 ```
 
 ## Add your user to the "docker" group

@@ -165,7 +165,8 @@ With that done, install the rest of the Python dependencies:
 ```
 (redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
 (redashvenv1) $ pip3 install --upgrade flake8 launchpadlib pip setuptools
-(redashvenv1) $ pip3 install -r requirements.txt -r requirements_dev.txt -r requirements_all_ds.txt
+(redashvenv1) $ pip3 install poetry
+(redashvenv1) $ poetry install
 ```
 
 # Configuring Pre-commit

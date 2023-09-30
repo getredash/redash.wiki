@@ -1,4 +1,4 @@
-# Next meeting date: [2023-10-28, 9am EDT / 3pm CEST / 12am AEDT](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231027T1300)
+# Next meeting date: [2023-10-28, 9am EDT / 3pm CEST / 11:59pm AEDT](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231027T1300)
 
 # 2023-09-30
 

@@ -10,7 +10,17 @@ Members present: Sid, Tak, Eric, Justin, deecay
   - works in sports analytics
   - got to know Redash through hobby chess data work (~2019), now own exercise data
 - Eric: 
-  - [redacted for now]
+  - Starfish Storage - analysis on filesystem data to minimize cost
+  - up to ~30tb databases
+  - Redash is a way for customers to look at their data
+  - BSD license is critical - Redash is patched + passed through to clients
+  - system to capture a PDF of dashboards and email to users
+    - headless chrome
+    - optionally attach CSVs
+  - Metabase might work, but AGPL-3 doesn't work as a license
+  - Redash lets you do whatever you want with the db (creating functions, temp tables, operators)
+  - background mostly in Postgres
+  - in upstate NY
 - Tak:
   - used to be a maintainer!
   - also used to organize a meetup in Japan: https://redash-meetup.connpass.com

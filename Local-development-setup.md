@@ -112,11 +112,11 @@ $ make create_database
 $ make up
 ```
 
-The `docker-compose ps` command should show all of the docker pieces
+The `docker compose ps` command should show all of the docker pieces
 are running:
 
 ```
-$ docker-compose ps
+$ docker compose ps
        Name                     Command                  State                                  Ports                            
 ---------------------------------------------------------------------------------------------------------------------------------
 redash_email_1       bin/maildev                      Up (healthy)   1025/tcp, 1080/tcp, 0.0.0.0:1080->80/tcp,:::1080->80/tcp    

@@ -13,8 +13,7 @@ These instructions [have been reported to work](https://github.com/getredash/red
 ## Install needed packages
 
 ```
-$ sudo apt -y install docker.io=20.10.*
-$ sudo apt-mark hold docker.io
+$ sudo apt -y install docker.io docker-buildx docker-compose-v2
 $ sudo apt -y install build-essential curl docker-compose pwgen python3-venv xvfb
 ```
 

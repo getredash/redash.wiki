@@ -1,4 +1,4 @@
-# Next meeting date: 2023-11-25, 8am EDT / 2pm CEST / 11:59pm AEDT
+# Next meeting date: 2023-11-25, 8am EST / 2pm CET / 11:59pm AEDT
 
 Time and date link: [link](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231125T1300)
 

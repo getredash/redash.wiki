@@ -1,6 +1,86 @@
-# Next meeting date: 2023-10-28, 9am EDT / 3pm CEST / 11:59pm AEDT
+# Next meeting date: 2023-11-25, 8am EDT / 2pm CEST / 11:59pm AEDT
 
-Time and date link: [link](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231028T1300)
+Time and date link: [link](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231125T1300)
+
+# 2023-10-28
+
+Members present: Justin, Deecay, Eric, Sid
+
+## Recent Topics
+
+### Docker preview image
+- seems to be catching some problems
+- how many people are using this? do we need to ask Arik for stats?
+- sub-accounts on redash dockerhub to use a "shared" login instead of Arik's?
+- Justin has some experience via pgautoupgrade
+- difference between pgautoupgrade and redash: officially sponsored OSS
+- date-tags?
+	- maybe leave for later, maybe first time someone asks for a stable version?
+	- currently has a permission problem, GHA currently works on a separate repo but we need to test on redash repo to see if permissions problem is still there
+
+### Ubuntu 22 upgrade
+- Eric's testing is all on ubuntu 22 + py3.10
+- only one file needs a patch: `sqlalchemy-utils` package, `observer.py`. which currently breaks redash on an existing db
+	- [maybe related issue](https://github.com/getredash/redash/pull/6491)? maybe we need something similar to upgrade sqlalchemy-utils?
+- binaries from dockerfile (mssql/databricks)
+	- mssql should be ok, according to Justin (also is debian 12 so Sid agrees)
+	- (databricks could be used as a pip dependency?) (do we need it?)
+		- could open a poll in discussions?
+- should we move dev to this? maybe in ~3-6 months?
+	- ubuntu 20 has support until april 2025, but py3.8 (bundled with ubuntu 20) only until october 2024
+	- update wiki, docs
+	- upgrade path?
+
+### Automatic migrations for redash
+- when someone boots up a newer version of redash, the application should migrate the database automatically
+	- ~~alembic?~~ migration is already set up, but we need to run it manually
+		- we should make sure the migration script is a no-op when no migrations available
+		- ask Arik why it wasn't set up this way? maybe incompatibility with SaaS environment or something similar?
+
+### Security
+- Justin hasn't looked at security things in the past ~month, probably not again for next 6-8 weeks
+- security advisories - need to be closed to disappear from list?
+	- we should read the docs lol
+- Eric to draft something on a current security problem
+- to discuss: fix/organize maintainer access (per-repo, for whole org, teams vs individuals?)
+	- touchpoint from Arik: he seems to be the only one to add people to the whole org
+		- might have private repos that we shouldn't be able to see (because of databricks ownership)
+
+## Recent changes
+
+### Development changes
+- removed Datree badge
+	- appeared to be some kind of code analysis thing, but closed now
+- Dockerfile moved to debian 12 (bookworm)
+- arm64 build takes too long on CI, we reverted
+	- might have to add arm runner for this
+		- Justin has an M1 Mac Mini, but we could also provision a raspberry pi
+- docker compose version was changed
+	- Eric already updated docs for this (install `docker-compose-v2`, could maybe install both v1 and v2?)
+
+### Backend changes
+- yandex metrica retries on 429
+- JSON runner now has pagination
+	- this uses 2 pretty common forms of pagination, according to PR author, and is flexible/configurable 
+	- Sid doesn't think we updated the docs
+- mysql runner has new connection options
+
+### Frontend changes
+- bigger text area for query description
+- BQ schema now shows up on schema
+- counter font size changed
+	- still in progress
+	- find another example in another piece of software?
+	  - Deecay mentioned Plotly has similar-ish issues and they haven't really solved it
+	- user needs to have some control
+	- decision: we should revert for now and make a bigger PR that allows choices
+	- Eric to continue work on this topic
+
+## Future topics for the monthly meetings
+- should we open a patreon for redash?
+- updating end user docs
+- project direction + organization
+	- use github projects?
 
 # 2023-09-30
 

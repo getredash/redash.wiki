@@ -46,6 +46,8 @@ Note: We'll skip the 2023-12-30 meeting due to holidays, and we'll meet again on
 ## How is everyone doing backups currently (for automated upgrades/migrations)?
 - both of us are using pg_dump/pg_dumpall
 
+---
+
 # 2023-10-28
 
 Members present: Justin, Deecay, Eric, Sid
@@ -125,6 +127,8 @@ Members present: Justin, Deecay, Eric, Sid
 - updating end user docs
 - project direction + organization
 	- use github projects?
+
+---
 
 # 2023-09-30
 

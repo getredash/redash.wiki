@@ -1,6 +1,50 @@
-# Next meeting date: 2023-11-25, 8am EST / 2pm CET / 11:59pm AEDT
+# Next meeting date: 2024-01-27, 8am EST / 2pm CET / 11:59pm AEDT
 
-Time and date link: [link](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20231125T1300)
+Time and date link: [link](https://www.timeanddate.com/worldclock/fixedtime.html?iso=20240127T1300)
+
+# 2023-11-25
+
+Members present: Deecay, Sid
+
+Note: We'll skip the 2023-12-30 meeting due to holidays, and we'll meet again on 2024-01-27.
+
+## Recent topics
+
+### Arm64 build
+- PR: https://github.com/getredash/redash/pull/6577
+- seems to be separating frontend out + enabling arm64
+- Sid asked to separate this into two PRs so that it's easier to track
+
+## Recent changes
+
+### Security
+- ~~werkzeug needs to be updated, but we need to update flask together with it~~ fixed with werkzeug 2.3.8
+
+### Dev changes
+- small typo fix in CI -> faster builds
+
+### Backend changes
+- saml setup is now following guidelines
+- rockset runner allows for multiple/specific virtual instances
+- e6data query runner
+
+### Frontend changes
+- trino displays catalog information
+- fork-able dashboards
+- numeral/numbro switch - should we revert?
+	- let's revert for now, no reply on [numbro issue](https://github.com/BenjaminVanRyseghem/numbro/issues/745)
+
+## What do we need to do for our first official Redash Community release?
+- we both agree that we should maybe just do a release and if necessary, create patches to fix broken query runners/functionality
+- very little testing (especially on frontend) so we understand the view of wanting to test things out thoroughly before releasing
+- probably better to talk as a larger group
+
+## Project direction + organization
+- Sid might just set up github projects to try it out
+- also probably better to talk as a larger group
+
+## How is everyone doing backups currently (for automated upgrades/migrations)?
+- both of us are using pg_dump/pg_dumpall
 
 # 2023-10-28
 

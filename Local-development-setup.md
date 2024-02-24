@@ -28,6 +28,7 @@ $ sudo usermod -aG docker $USER
 
 ```
 $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+## You may need to save as a script file first, then change she-bang to point to correct shell
 ```
 
 Now log out of your desktop, then back in again, for the group change to become effective and nvm to be available
@@ -52,7 +53,7 @@ $ nvm list
 ## Install Yarn 1.x
 
 ```
-$ npm install --global yarn@1.22.19
+$ npm install -g yarn@1.22.19
 ```
 
 ## Clone the Redash source code and install the NodeJS dependencies

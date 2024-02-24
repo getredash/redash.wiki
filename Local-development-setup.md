@@ -14,6 +14,7 @@ These instructions [have been reported to work](https://github.com/getredash/red
 
 ```
 $ sudo apt -y install docker.io docker-buildx docker-compose-v2
+## NOTE: You may need to remove the corresponding docker plugins first if the above command fails
 $ sudo apt -y install build-essential curl docker-compose pwgen python3-venv xvfb
 ```
 

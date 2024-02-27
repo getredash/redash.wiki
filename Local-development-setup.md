@@ -34,14 +34,12 @@ $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bas
 Now log out of your desktop, then back in again, for the group change to become effective and nvm to be available
 
 
-## Install NodeJS version 16
-
-Yes, it's End Of Life.  But we need to use version 16 for now until we've updated some other stuff.
+## Install NodeJS version 18
 
 ```
-$ nvm install --lts 16
-$ nvm alias default 16
-$ nvm use 16
+$ nvm install --lts 18
+$ nvm alias default 18
+$ nvm use 18
 ```
 
 Confirm version 16 of NodeJS is active:

@@ -42,7 +42,7 @@ $ nvm alias default 18
 $ nvm use 18
 ```
 
-Confirm version 16 of NodeJS is active:
+Confirm version 18 of NodeJS is active:
 
 ```
 $ nvm list

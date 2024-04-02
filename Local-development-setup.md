@@ -51,7 +51,7 @@ $ nvm list
 ## Install Yarn 1.x
 
 ```
-$ npm install -g yarn@1.22.19
+$ npm install -g yarn@1.22.22
 ```
 
 ## Clone the Redash source code and install the NodeJS dependencies

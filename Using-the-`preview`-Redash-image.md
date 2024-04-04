@@ -12,6 +12,8 @@ Use the `setup.sh` script from [here](https://github.com/getredash/setup), and r
 $ sudo ./setup.sh --preview
 ```
 
+# Further configuration
+
 When that finishes, you need to add a few items to the environment file in `/opt/redash/env` to complete the configuration.
 
 ### Redash host name

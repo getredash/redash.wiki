@@ -8,7 +8,7 @@ We'll likely migrate more user-facing info to the [Redash knowledge base](https:
 
 ### For users
 
-* [Installing the Redash preview version](https://github.com/getredash/redash/wiki/Using-the-%60preview%60-Redash-image) - How to install the `preview` image of Redash
+* [Installing the Redash preview version](https://github.com/getredash/redash/wiki/Using-the-%60preview%60-Redash-image) - How to install the `preview` version of Redash
 
 ### For developers
 

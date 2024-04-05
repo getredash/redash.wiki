@@ -20,9 +20,9 @@ When that finishes, you need to add a few items to the environment file in `/opt
 
 Without this, emails sent by Redash will be missing the server name in embedded links.
 
-eg `/something/` instead of `https://your.server/something`
+So they'll have urls like just `/something/` instead of `https://your.server/something`, which many email programs won't even realise should be clickable links.
 
-Make sure to include the `http://` or `https://` text fragment at the start, otherwise that will be missing from the emails too
+Make sure to include the `http://` or `https://` text fragment at the start of the string too, otherwise it will be missing from the emails.
 
 ```
 REDASH_HOST=http://your.server
@@ -30,7 +30,7 @@ REDASH_HOST=http://your.server
 
 ### Outbound email sending
 
-For Redash to send email, it needs to know how to send email.
+For Redash to send email, it needs to know how to send it.
 
 @justinclift uses an external service called [SMTP2Go](https://www.smtp2go.com) which has proven to be reliable, and not expensive.  They have a free tier as well which is probably all most people would need.
 
@@ -45,7 +45,7 @@ REDASH_MAIL_USERNAME=an_smtp2go_username
 REDASH_MAIL_PASSWORD=the_matching_smtp2go_password
 ```
 
-Then apply those changes:
+Then apply the changes:
 
 ```
 $ cd /opt/redash

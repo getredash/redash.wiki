@@ -1,6 +1,6 @@
 These are (at least initially) some rough notes on how to use the Redash `preview` image, including workarounds for any issues found.
 
-***Note*** that this is being written with the Redash `24.04-dev` docker image in mind
+***Note*** that this is being written with the Redash `24.04.0-dev` docker image in mind
 
 # How to install
 

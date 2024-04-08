@@ -24,7 +24,12 @@ Compiles the Redash front end web interface.
 
 ## `make clean`
 
-Shuts down the running Redash docker containers, then removes them.
+Shuts down the running Redash docker containers, then removes them and their associated Docker images.
+
+
+## `make clean-all`
+
+An extension to the `make clean` command above, this one also removes the Redis, pgautoupgrade, and older Redash Docker images.
 
 
 ## `make compose_build`

@@ -2,7 +2,7 @@ Redash uses [GNU Make](https://www.gnu.org/software/make/) for running commands.
 
 eg `make build`, `make test`, and so on
 
-This page list the available `make` commands for Redash, and explains what they do
+This page lists the available `make` commands for Redash, and explains what they do
 
 [TODO - Add a similar page for the yarn commands]
 

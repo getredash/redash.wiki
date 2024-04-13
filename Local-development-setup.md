@@ -27,7 +27,7 @@ $ sudo usermod -aG docker $USER
 ## Install Node Version Manager
 
 ```
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ## You may need to save as a script file first, then change she-bang to point to correct shell
 ```
 

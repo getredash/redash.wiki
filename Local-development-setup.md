@@ -107,7 +107,6 @@ redash_worker      latest    85bc2dc57801   2 minutes ago   1.38GB
 # Start Redash locally, using the docker images you just built
 
 ```
-$ make create_database
 $ make up
 ```
 

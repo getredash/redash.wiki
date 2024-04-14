@@ -105,7 +105,7 @@ We use Cypress version 11.2.0 for End to End (E2E) testing.  It mostly works ok,
 Cypress requires some GUI related libraries to be installed before it will run, so lets install those:
 
 ```
-$ sudo apt install libgtk2.0-0 libgtk-3-0 libgbm-dev libnotify-dev libnss3 libxss1 libasound2 \
+$ sudo apt -y install libgtk2.0-0 libgtk-3-0 libgbm-dev libnotify-dev libnss3 libxss1 libasound2 \
     libxtst6 xauth xvfb
 ```
 

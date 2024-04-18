@@ -67,6 +67,11 @@ This runs the javascript unit tests for the front end.
 This runs the Python flake8 lint testing script in [bin/flake8_tests.sh](https://github.com/getredash/redash/blob/master/bin/flake8_tests.sh)
 
 
+## `make pydeps`
+
+This installs the Python dependencies, including poetry, black, and ruff.
+
+
 ## `make redis-cli`
 
 Starts an interactive session of the redis CLI with the local Redash Redis container.

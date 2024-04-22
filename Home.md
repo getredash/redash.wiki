@@ -9,6 +9,7 @@ We'll likely migrate more user-facing info to the [Redash knowledge base](https:
 ### For users
 
 * [Installing the Redash preview version](https://github.com/getredash/redash/wiki/Using-Redash-%60preview%60) - How to install the `preview` version of Redash
+* [How to add the first user without using the web interface](https://github.com/getredash/redash/wiki/How-to-add-the-first-user-(Admin)-to-Redash-without-using-the-web-interface) - Useful if you want to create the first user directly using SQL
 
 ### For developers
 

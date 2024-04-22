@@ -2,7 +2,7 @@ Configuring the first Redash user after installation is normally done through a 
 
 Sometimes that's not a suitable approach, such as when Redash is exposed to the public internet and you may not be able to secure it first (firewall, security groups, etc).
 
-For those situations, you can add the user directly to Redash before even starting the web interface.
+For those situations, you can add the user directly to Redash before starting the web interface.
 
 ## The SQL
 

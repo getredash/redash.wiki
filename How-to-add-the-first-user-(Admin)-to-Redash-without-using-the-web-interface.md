@@ -10,17 +10,18 @@ The following SQL does that for Redash 10.1.0, though you need to replace the va
 
 ```
 INSERT INTO public.organizations (updated_at, created_at, id, name, slug, settings)
-    VALUES (now(), now(), 1, '__ORGANISATION_NAME__', 'default', '{"settings": {"beacon_consent": false}}');
+    VALUES (now(), now(), 1, '__ORGANISATION_NAME__', 'default',
+            '{"settings": {"beacon_consent": false}}');
 
 INSERT INTO public.groups (id, org_id, type, name, permissions, created_at)
     VALUES (1, 1, 'builtin', 'admin', '{admin,super_admin}', now());
 
 INSERT INTO public.groups (id, org_id, type, name, permissions, created_at)
-    VALUES (2, 1, 'builtin', 'default', '{create_dashboard,create_query,edit_dashboard,edit_query,view_query,' ||
-                                        'view_source,execute_query,list_users,schedule_query,list_dashboards,' ||
-                                        'list_alerts,list_data_sources}', '2024-04-21 23:25:13.827925+00');
+    VALUES (2, 1, 'builtin', 'default', '{create_dashboard,create_query,edit_dashboard,edit_query,view_query,view_source,execute_query,list_users,schedule_query,list_dashboards,list_alerts,list_data_sources}',
+            '2024-04-21 23:25:13.827925+00');
 
-INSERT INTO public.users (updated_at, created_at, id, org_id, name, email, password_hash, groups, api_key, details)
+INSERT INTO public.users (updated_at, created_at, id, org_id, name, email, password_hash, groups,
+                          api_key, details)
     VALUES (now(), now(), 1, 1, '__USER_FULL_NAME__', '__EMAIL_ADDRESS__', '__PASSWORD__',
             '{1,2}', '__API_KEY__', format('{"active_at": "%s"}', now())::json);
 ```

@@ -6,7 +6,7 @@ For those situations, you can add the user directly to Redash before starting th
 
 ## The SQL
 
-The following SQL does that for Redash 10.1.0, though you need to replace the various __PLACEHOLDER__ strings first:
+The following SQL does that for Redash 10.1.0, though you need to replace the various __\_\_PLACEHOLDER____ strings first:
 
 ```
 INSERT INTO public.organizations (updated_at, created_at, id, name, slug, settings)
@@ -64,7 +64,7 @@ $ python3
 
 ## How to load that SQL into Redash
 
-Lets say you've saved the above SQL to a file called `setup.sql`, and replaced the __PLACEHOLDERS__ in it.
+Lets say you've saved the above SQL to a file called `setup.sql`, and replaced the __\_\_PLACEHOLDER____ in it.
 
 You then load the `setup.sql` into Redash using this command:
 

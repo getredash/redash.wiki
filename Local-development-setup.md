@@ -1,12 +1,12 @@
 ## Requirements
 
-This document is being written on an Ubuntu 20.04 desktop, so the instructions may need some adjustment on other distributions (etc).
+This document is being written on an Ubuntu 22.04 desktop, so the instructions may need some adjustment on other distributions (etc).
 
-Ubuntu 20.04 uses Python 3.8, so that's the version of Python we'll be using (where it's needed).
+Ubuntu 22.04 uses Python 3.10, so that's the version of Python we'll be using (where it's needed).
 
 ### Windows WSL2
 
-These instructions [have been reported to work](https://github.com/getredash/redash/issues/6151#issuecomment-1625661618) without any changes on Windows WSL2 (Ubuntu 20.04).
+These instructions [have been reported to work](https://github.com/getredash/redash/issues/6151#issuecomment-1625661618) without any changes on Windows WSL2.
 
 # Set up the prerequisites
 

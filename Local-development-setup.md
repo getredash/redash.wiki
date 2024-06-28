@@ -18,6 +18,10 @@ $ sudo apt -y install docker.io docker-buildx docker-compose-v2
 $ sudo apt -y install build-essential curl docker-compose pwgen python3-venv xvfb
 ```
 
+> [!NOTE]
+> If you're installing on GitHub Codespaces, you need run the following commands:  
+> `$ sudo apt purge moby-buildx && sudo apt install containerd`
+
 ## Add your user to the "docker" group
 
 ```

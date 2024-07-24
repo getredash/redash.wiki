@@ -3,21 +3,39 @@
 - Fix regression in schema upgrade/downgrade [#7068](https://github.com/getredash/redash/pull/7068)
 - Add option to toggle sort on pie charts [#7055](https://github.com/getredash/redash/pull/7055)
 - Make Redash FIPS compatible [#7049](https://github.com/getredash/redash/pull/7049)
+- Athena
+  - Support Arbitrary Catalog ID [#7059](https://github.com/getredash/redash/pull/7059)
 
 ## 24.07.0
 
-- PostgreSQL
-  - Only list tables where schema has `USAGE` permission [#7000](https://github.com/getredash/redash/pull/7000)
 - Update to Python 3.10 [#6991](https://github.com/getredash/redash/pull/6991)
 - Map() implementation fix for chart labels
+- PostgreSQL
+  - Only list tables where schema has `USAGE` permission [#7000](https://github.com/getredash/redash/pull/7000)
 
 ## 24.06.0
 
-- Slack alert links are clickable
+_broken_
 
-## 23.12.1
+## 24.05.0
 
+_broken_
+
+## 24.04.0
+
+_broken_
+
+## 24.02.0
+
+- Converted `text` columns to `jsonb` [#6687](https://github.com/getredash/redash/pull/6687) [#6713](https://github.com/getredash/redash/pull/6713)
 - Update query hash with parameters applied [#6683](https://github.com/getredash/redash/pull/6683)
+
+## 24.01.0
+
+- Prometheus:
+  - Add ssl support [#6657](https://github.com/getredash/redash/pull/6657)
+- Influxdb
+  - Add v2 query runner [#6646](https://github.com/getredash/redash/pull/6683)
 
 ## 23.12.0
 

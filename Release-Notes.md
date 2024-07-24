@@ -25,6 +25,10 @@ _broken_
 
 _broken_
 
+## 24.03.0
+
+- Publish preview Docker image when release candidate is tagged [#6787](https://github.com/getredash/redash/pull/6787) [#6789](https://github.com/getredash/redash/pull/6787)
+
 ## 24.02.0
 
 - Converted `text` columns to `jsonb` [#6687](https://github.com/getredash/redash/pull/6687) [#6713](https://github.com/getredash/redash/pull/6713)

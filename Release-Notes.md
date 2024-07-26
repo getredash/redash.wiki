@@ -5,6 +5,7 @@
 - Make Redash FIPS compatible [#7049](https://github.com/getredash/redash/pull/7049)
 - Athena
   - Support Arbitrary Catalog ID [#7059](https://github.com/getredash/redash/pull/7059)
+- Add new text pattern parameter type [#7025](https://github.com/getredash/redash/pull/7025)
 
 ## 24.07.0
 
@@ -51,3 +52,17 @@ _broken_
 - Add unarchive button to dashboard
 - Add fork dashboard function
 - Default to last used datasource
+- Regression fix
+  - Revert "Switch from numeral to numbro)" [#6595](https://github.com/getredash/redash/pull/6595)
+
+## 23.11.0
+
+- Add query Runner for Yandex Disk
+- New connection options for MySQL [#6538](https://github.com/getredash/redash/pull/6538)
+- Regression fix
+  - Revert "Render counter widgets using relative font size" [#6566](https://github.com/getredash/redash/pull/#6566)
+
+# 23.10.0
+
+- Avoid updating query result for archived queries [#6488](https://github.com/getredash/redash/pull/6488)
+- Add Tinybird query runner [#5616](https://github.com/getredash/redash/pull/#5616)

@@ -44,11 +44,6 @@ _broken_
 
 ## 23.12.0
 
-- Add support for a default alert template [#5996](https://github.com/getredash/redash/pull/5996)
-- Allow RSA key used for JWT to be specified as a file path [#6271](https://github.com/getredash/redash/pull/6271)
-- Allow the X and Y tick format to be customized using a [D3 format string](https://redash.io/help/user-guide/visualizations/formatting-axis/) [#6370](https://github.com/getredash/redash/pull/6370)
-- Add 'click' functionality for Chart visualization
-- New alert destinations: Microsoft Teams, Datadog, Asana, Webex
 - Add unarchive button to dashboard
 - Add fork dashboard function
 - Default to last used datasource
@@ -66,3 +61,13 @@ _broken_
 
 - Avoid updating query result for archived queries [#6488](https://github.com/getredash/redash/pull/6488)
 - Add Tinybird query runner [#5616](https://github.com/getredash/redash/pull/#5616)
+
+# 23.09.0
+
+- Allow the X and Y tick format to be customized using a [D3 format string](https://redash.io/help/user-guide/visualizations/formatting-axis/) [#6370](https://github.com/getredash/redash/pull/6370)
+- Add support for a default alert template [#5996](https://github.com/getredash/redash/pull/5996)
+- New alert destination: Asana [#5753](https://github.com/getredash/redash/pull/5753]
+- Fix query refresh if name contain control characters [#5602](https://github.com/getredash/redash/pull/5602)
+- Allow RSA key used for JWT to be specified as a file path [#6271](https://github.com/getredash/redash/pull/6271)
+- Add 'click' functionality for Chart visualization
+

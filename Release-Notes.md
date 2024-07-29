@@ -6,6 +6,7 @@
 - Athena
   - Support Arbitrary Catalog ID [#7059](https://github.com/getredash/redash/pull/7059)
 - Add new text pattern parameter type [#7025](https://github.com/getredash/redash/pull/7025)
+- Add ability to fix table columns in place [#7019](https://github.com/getredash/redash/pull/7019)
 
 ## 24.07.0
 
@@ -57,12 +58,12 @@ _broken_
 - Regression fix
   - Revert "Render counter widgets using relative font size" [#6566](https://github.com/getredash/redash/pull/#6566)
 
-# 23.10.0
+## 23.10.0
 
 - Avoid updating query result for archived queries [#6488](https://github.com/getredash/redash/pull/6488)
 - Add Tinybird query runner [#5616](https://github.com/getredash/redash/pull/#5616)
 
-# 23.09.0
+## 23.09.0
 
 - Allow the X and Y tick format to be customized using a [D3 format string](https://redash.io/help/user-guide/visualizations/formatting-axis/) [#6370](https://github.com/getredash/redash/pull/6370)
 - Add support for a default alert template [#5996](https://github.com/getredash/redash/pull/5996)

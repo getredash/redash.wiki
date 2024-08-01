@@ -1,4 +1,4 @@
-This document is being written on a Debian 12 desktop, so the instructions may need some adjustment on other distributions.
+This document is written on a Debian 12 desktop, so the instructions may need some adjustment on other distributions.
 
 The [asdf](https://asdf-vm.com) runtime version manager is used for installing Python and NodeJS.
 

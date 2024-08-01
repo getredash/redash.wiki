@@ -98,23 +98,6 @@ Install Redash's Python dependencies into the virtual environment:
 (redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
 (redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
 (redashvenv1) $ pip3 install poetry && poetry install --only main,all_ds,dev
-```
-
-# Configure Pre-commit
-
-Before committing changes to GitHub or creating a pull request, the source code needs to be checked and formatted to meet our quality standards:
-
-```
-(redashvenv1) $ make format
-pre-commit run --all-files
-isort....................................................................Passed
-black....................................................................Passed
-flake8...................................................................Passed
-```
-
-Enable the automatic Pre-commit check before commit:
-
-```
 (redashvenv1) $ pre-commit install
 ```
 

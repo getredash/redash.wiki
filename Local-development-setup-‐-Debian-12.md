@@ -24,7 +24,7 @@ $ cat <<EOF >> ~/.bashrc
 EOF
 ```
 
-Then restart the terminal session
+Then restart the terminal session so asdf becomes available.
 
 ## Install Docker
 

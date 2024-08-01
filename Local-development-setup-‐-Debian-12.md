@@ -8,7 +8,7 @@ The [asdf](https://asdf-vm.com) runtime version manager is used for installing P
 ## Install required Debian packages 
 
 ```
-$ sudo apt -y install --no-install-recommends build-essential curl default-libmysqlclient-dev
+$ sudo apt -y install --no-install-recommends build-essential curl default-libmysqlclient-dev \
   freetds-dev libffi-dev libpq-dev libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev \
   python3-dev pwgen unixodbc-dev xmlsec1 xvfb
 ```

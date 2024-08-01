@@ -10,7 +10,8 @@ The [asdf](https://asdf-vm.com) runtime version manager is used for installing P
 ```
 $ sudo apt -y install --no-install-recommends build-essential curl default-libmysqlclient-dev \
   freetds-dev git libbz2-dev libffi-dev libncurses-dev libpq-dev libreadline-dev libsasl2-dev \
-  libsasl2-modules-gssapi-mit libsqlite3-dev libssl-dev python3-dev pwgen unixodbc-dev xmlsec1 xvfb
+  libsasl2-modules-gssapi-mit libsqlite3-dev libssl-dev liblzma-dev python3-dev pwgen \
+  unixodbc-dev xmlsec1 xvfb
 ```
 
 ## Install asdf

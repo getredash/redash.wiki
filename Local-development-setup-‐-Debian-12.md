@@ -15,6 +15,7 @@ $ sudo apt -y install --no-install-recommends build-essential curl default-libmy
 ## Install asdf
 
 ```
+$ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.0
 $ cat <<EOF >> ~/.bashrc
 . "\$HOME/.asdf/asdf.sh"
 . "\$HOME/.asdf/completions/asdf.bash"

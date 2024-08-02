@@ -24,71 +24,71 @@
 
 ## 24.06.0 [broken]
 
-* Sync .nvmrc with workflow \#6958  
-* Fix 'str' object has no attribute 'pop' error when parsing query \#6941  
-* pgautoupgrade now does multi-arch builds \#6939  
-* Fix error serialization \#6937  
+* Sync .nvmrc with workflow [\#6958](https://github.com/getredash/redash/pull/6958)
+* Fix 'str' object has no attribute 'pop' error when parsing query [\#6941](https://github.com/getredash/redash/pull/6941)
+* pgautoupgrade now does multi-arch builds [\#6939](https://github.com/getredash/redash/pull/6939)
+* Fix error serialization [\#6937](https://github.com/getredash/redash/pull/6937)
 * Dependencies  
-  * Bump requests from 2.31.0 to 2.32.0 \#6981  
-  * Bump pyodbc from 4.0.28 to 5.1.0 \#6962  
-  * Bump jinja2 from 3.1.3 to 3.1.4 \#6951
+  * Bump requests from 2.31.0 to 2.32.0 [\#6981](https://github.com/getredash/redash/pull/6981)
+  * Bump pyodbc from 4.0.28 to 5.1.0 [\#6962](https://github.com/getredash/redash/pull/6962)
+  * Bump jinja2 from 3.1.3 to 3.1.4 [\#6951](https://github.com/getredash/redash/pull/6951)
 
 
 ## 24.05.0 [broken]
 
-* Downgrade 'codecov-action' version from v4 to v3 \#6930  
-* Source .env when running docker containers \#6927  
-* Update widgets.py \#6926  
-* Use staticPath var to fetch unsupportedRedirect.js \#6923  
-* Remove workaround from check\_csrf() \#6919  
-* Bugfix: unable to parse elasticsearch index mappings \#6918  
-* Consistent rq status naming and handling \#6913  
-* Rq upgrade \#6902  
-* Fix: aws elasticsearch typo \#6899  
-* Add pydeps Makefile target for installing Python dependencies \#6890  
-* Improve the text displayed when using the command line \#6884  
-* Change default webUI port back to 5001 \#6883  
-* Fix: unquote values in compose \#6882  
-* Fixed local setup to run on ARM64 \#6877  
-* Fix for coverage \#6872  
-* Use default docker repo name if variable is not defined \#6870  
-* Fix percy for a branch \#6868  
-* Update yarn to current latest in 1.22.x series \#6858  
-* Extend \`make up\` to automatically initialise the database \#6855  
-* Remove version check and all of the data sharing \#6852  
-* Automatically use the latest version of PostgreSQL \#6851  
-* Remove Qubole query runner \#6848  
-* Update "make clean" to remove Redash dev Docker images \#6847  
-* Handle timedelta in query results \#6846  
-* Autoformat hyperlinks in Slack alerts \#6845  
-* Flatten all level for MongoDB data source \#6844  
-* Use setup-python@v5, setup-node@v4 \#6842  
-* Filter widget results to fix tests during repeatable execution \#6693  
-* Reuse built frontend in ci, merge compose files \#6674  
-* Show pg and athena column comments and table descriptions as antd tooltip if they are defined \#6582  
+* Downgrade 'codecov-action' version from v4 to v3 [\#6930](https://github.com/getredash/redash/pull/6930)
+* Source .env when running docker containers [\#6927](https://github.com/getredash/redash/pull/6927)
+* Update widgets.py [\#6926](https://github.com/getredash/redash/pull/6926)
+* Use staticPath var to fetch unsupportedRedirect.js [\#6923](https://github.com/getredash/redash/pull/6923)
+* Remove workaround from check\_csrf() [\#6919](https://github.com/getredash/redash/pull/6919)
+* Bugfix: unable to parse elasticsearch index mappings [\#6918](https://github.com/getredash/redash/pull/6918)
+* Consistent rq status naming and handling [\#6913](https://github.com/getredash/redash/pull/6913)
+* Rq upgrade [\#6902](https://github.com/getredash/redash/pull/6902)
+* Fix: aws elasticsearch typo [\#6899](https://github.com/getredash/redash/pull/6899)
+* Add pydeps Makefile target for installing Python dependencies [\#6890](https://github.com/getredash/redash/pull/6890)
+* Improve the text displayed when using the command line [\#6884](https://github.com/getredash/redash/pull/6884)
+* Change default webUI port back to 5001 [\#6883](https://github.com/getredash/redash/pull/6883)
+* Fix: unquote values in compose [\#6882](https://github.com/getredash/redash/pull/6882)
+* Fixed local setup to run on ARM64 [\#6877](https://github.com/getredash/redash/pull/6877)
+* Fix for coverage [\#6872](https://github.com/getredash/redash/pull/6872)
+* Use default docker repo name if variable is not defined [\#6870](https://github.com/getredash/redash/pull/6870)
+* Fix percy for a branch [\#6868](https://github.com/getredash/redash/pull/6868)
+* Update yarn to current latest in 1.22.x series [\#6858](https://github.com/getredash/redash/pull/6858)
+* Extend \`make up\` to automatically initialise the database [\#6855](https://github.com/getredash/redash/pull/6855)
+* Remove version check and all of the data sharing [\#6852](https://github.com/getredash/redash/pull/6852)
+* Automatically use the latest version of PostgreSQL [\#6851](https://github.com/getredash/redash/pull/6851)
+* Remove Qubole query runner [\#6848](https://github.com/getredash/redash/pull/6848)
+* Update "make clean" to remove Redash dev Docker images [\#6847](https://github.com/getredash/redash/pull/6847)
+* Handle timedelta in query results [\#6846](https://github.com/getredash/redash/pull/6846)
+* Autoformat hyperlinks in Slack alerts [\#6845](https://github.com/getredash/redash/pull/6845)
+* Flatten all level for MongoDB data source [\#6844](https://github.com/getredash/redash/pull/6844)
+* Use setup-python@v5, setup-node@v4 [\#6842](https://github.com/getredash/redash/pull/6842)
+* Filter widget results to fix tests during repeatable execution [\#6693](https://github.com/getredash/redash/pull/6693)
+* Reuse built frontend in ci, merge compose files [\#6674](https://github.com/getredash/redash/pull/6674)
+* Show pg and athena column comments and table descriptions as antd tooltip if they are defined [\#6582](https://github.com/getredash/redash/pull/6582)
 * Dependencies  
-  * Bump gunicorn to 22.0.0 \#6900  
-  * Bump sqlparse from 0.4.4 to 0.5.0 \#6895  
-  * Bump dnspython from 2.4.2 to 2.6.1 \#6886  
-  * Bump python-oracledb from 2.0.1 to 2.1.2 \#6881  
-  * Bump idna from 3.6 to 3.7 \#6878  
-  * Bump tar from 6.1.15 to 6.2.1 \#6866  
-  * Bump pymongo from 4.3.3 to 4.6.3 \#6863
+  * Bump gunicorn to 22.0.0 [\#6900](https://github.com/getredash/redash/pull/6900)
+  * Bump sqlparse from 0.4.4 to 0.5.0 [\#6895](https://github.com/getredash/redash/pull/6895)
+  * Bump dnspython from 2.4.2 to 2.6.1 [\#6886](https://github.com/getredash/redash/pull/6886)
+  * Bump python-oracledb from 2.0.1 to 2.1.2 [\#6881](https://github.com/getredash/redash/pull/6881)
+  * Bump idna from 3.6 to 3.7 [\#6878](https://github.com/getredash/redash/pull/6878)
+  * Bump tar from 6.1.15 to 6.2.1 [\#6866](https://github.com/getredash/redash/pull/6866)
+  * Bump pymongo from 4.3.3 to 4.6.3 [\#6863](https://github.com/getredash/redash/pull/6863)
 
 ## 24.04.0 [broken]
 
-* Handle decimal types in query results \#6837  
-* Uncaught rejection promise error in Edit Visualization Dialog Modal \#6794  
-* Add RisingWave support \#6776  
-* Schedule may not contain an until key \#6771  
-* ClickHouse query runner: fixed error message \#6764  
-* BigQuery: use default for useQueryAnnotation option \#6824  
+* Handle decimal types in query results [\#6837](https://github.com/getredash/redash/pull/6837)
+* BigQuery: use default for useQueryAnnotation option [\#6824](https://github.com/getredash/redash/pull/6824) 
+* Uncaught rejection promise error in Edit Visualization Dialog Modal [\#6794](https://github.com/getredash/redash/pull/6794)
+* Add RisingWave support [\#6776](https://github.com/getredash/redash/pull/6776)
+* Schedule may not contain an until key [\#6771](https://github.com/getredash/redash/pull/6771)
+* ClickHouse query runner: fixed error message [\#6764](https://github.com/getredash/redash/pull/6764)
 * Dependencies  
-  * Bump express from 4.18.2 to 4.19.2 \#6838  
-  * Bump webpack-dev-middleware from 5.3.3 to 5.3.4 \#6829  
-  * Bump jwcrypto from 1.5.1 to 1.5.6 \#6816  
-  * Bump follow-redirects from 1.15.5 to 1.15.6 in /viz-lib \#6813  
-  * Bump es5-ext from 0.10.53 to 0.10.63 in /viz-lib \#6782
+  * Bump express from 4.18.2 to 4.19.2 [\#6838](https://github.com/getredash/redash/pull/6838)
+  * Bump webpack-dev-middleware from 5.3.3 to 5.3.4 [\#6829](https://github.com/getredash/redash/pull/6829)
+  * Bump jwcrypto from 1.5.1 to 1.5.6 [\#6816](https://github.com/getredash/redash/pull/6816)
+  * Bump follow-redirects from 1.15.5 to 1.15.6 in /viz-lib [\#6813](https://github.com/getredash/redash/pull/6813)
+  * Bump es5-ext from 0.10.53 to 0.10.63 in /viz-lib [\#6782](https://github.com/getredash/redash/pull/6782)
 
 ## 24.03.0
 

@@ -40,18 +40,14 @@
 ## 24.05.0 [broken]
 
 * Downgrade 'codecov-action' version from v4 to v3 [\#6930](https://github.com/getredash/redash/pull/6930)
-* Source .env when running docker containers [\#6927](https://github.com/getredash/redash/pull/6927)
 * Update widgets.py [\#6926](https://github.com/getredash/redash/pull/6926)
 * Use staticPath var to fetch unsupportedRedirect.js [\#6923](https://github.com/getredash/redash/pull/6923)
 * Remove workaround from check\_csrf() [\#6919](https://github.com/getredash/redash/pull/6919)
 * Bugfix: unable to parse elasticsearch index mappings [\#6918](https://github.com/getredash/redash/pull/6918)
 * Consistent rq status naming and handling [\#6913](https://github.com/getredash/redash/pull/6913)
-* Rq upgrade [\#6902](https://github.com/getredash/redash/pull/6902)
 * Fix: aws elasticsearch typo [\#6899](https://github.com/getredash/redash/pull/6899)
 * Add pydeps Makefile target for installing Python dependencies [\#6890](https://github.com/getredash/redash/pull/6890)
 * Improve the text displayed when using the command line [\#6884](https://github.com/getredash/redash/pull/6884)
-* Change default webUI port back to 5001 [\#6883](https://github.com/getredash/redash/pull/6883)
-* Fix: unquote values in compose [\#6882](https://github.com/getredash/redash/pull/6882)
 * Fixed local setup to run on ARM64 [\#6877](https://github.com/getredash/redash/pull/6877)
 * Fix for coverage [\#6872](https://github.com/getredash/redash/pull/6872)
 * Use default docker repo name if variable is not defined [\#6870](https://github.com/getredash/redash/pull/6870)
@@ -65,7 +61,6 @@
 * Handle timedelta in query results [\#6846](https://github.com/getredash/redash/pull/6846)
 * Autoformat hyperlinks in Slack alerts [\#6845](https://github.com/getredash/redash/pull/6845)
 * Flatten all level for MongoDB data source [\#6844](https://github.com/getredash/redash/pull/6844)
-* Use setup-python@v5, setup-node@v4 [\#6842](https://github.com/getredash/redash/pull/6842)
 * Filter widget results to fix tests during repeatable execution [\#6693](https://github.com/getredash/redash/pull/6693)
 * Reuse built frontend in ci, merge compose files [\#6674](https://github.com/getredash/redash/pull/6674)
 * Show pg and athena column comments and table descriptions as antd tooltip if they are defined [\#6582](https://github.com/getredash/redash/pull/6582)
@@ -77,6 +72,7 @@
   * Bump idna from 3.6 to 3.7 [\#6878](https://github.com/getredash/redash/pull/6878)
   * Bump tar from 6.1.15 to 6.2.1 [\#6866](https://github.com/getredash/redash/pull/6866)
   * Bump pymongo from 4.3.3 to 4.6.3 [\#6863](https://github.com/getredash/redash/pull/6863)
+  * Bump Rq from 1.9.0 to 1.16.1 [\#6902](https://github.com/getredash/redash/pull/6902)
 
 ## 24.04.0 [broken]
 

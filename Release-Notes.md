@@ -1,11 +1,14 @@
 ## 24.08.0
 
-* Fix regression in schema upgrade/downgrade [\#7068](https://github.com/getredash/redash/pull/7068)  
+* Remove defaults set during schema upgrade/downgrade [\#7068](https://github.com/getredash/redash/pull/7068)  
 * Athena: Support Arbitrary Catalog ID [\#7059](https://github.com/getredash/redash/pull/7059)  
 * Add option to toggle sort on pie charts [\#7055](https://github.com/getredash/redash/pull/7055)  
 * Conditionally render tooltip for Edit alert button [\#7054](https://github.com/getredash/redash/pull/7054)  
 * Make Redash FIPS compatible [\#7049](https://github.com/getredash/redash/pull/7049)  
+* Add a label for Restyler's PR and Bump component version [\#7037](https://github.com/getredash/redash/pull/7037)  
 * Add new text pattern parameter input type [\#7025](https://github.com/getredash/redash/pull/7025)  
+* Adding ability to fix table columns in place [\#7019](https://github.com/getredash/redash/pull/7019)  
+* Fixed frontend test deprecation warnings [\#7013](https://github.com/getredash/redash/pull/7013)  
 * Dependencies  
   * Bump setuptools from 69.0.3 to 70.0.0 [\#7060](https://github.com/getredash/redash/pull/7060)  
   * Bump requests to 2.32.3 [\#7057](https://github.com/getredash/redash/pull/7057)  

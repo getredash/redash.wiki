@@ -26,6 +26,9 @@ $ sudo apt -y install build-essential curl docker-compose pwgen python3-venv xvf
 
 ```
 $ sudo usermod -aG docker $USER
+$ newgrp docker
+$ sudo systemctl restart docker
+$ sudo chmod 666 /var/run/docker.sock
 ```
 
 ## Install Node Version Manager

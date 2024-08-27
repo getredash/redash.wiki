@@ -7,7 +7,7 @@
 * Make Redash FIPS compatible [\#7049](https://github.com/getredash/redash/pull/7049)  
 * Add a label for Restyler's PR and Bump component version [\#7037](https://github.com/getredash/redash/pull/7037)  
 * Add new text pattern parameter input type [\#7025](https://github.com/getredash/redash/pull/7025)  
-* Adding ability to fix table columns in place [\#7019](https://github.com/getredash/redash/pull/7019)  
+* Adding ability to fix table columns in place [\#7019](https://github.com/getredash/redash/pull/7019) (_reverted in [#7131](https://github.com/getredash/redash/pull/7131)_)
 * Fixed frontend test deprecation warnings [\#7013](https://github.com/getredash/redash/pull/7013)  
 * Dependencies  
   * Bump setuptools from 69.0.3 to 70.0.0 [\#7060](https://github.com/getredash/redash/pull/7060)  

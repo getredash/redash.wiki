@@ -1,3 +1,28 @@
+## 24.09.0
+
+* Add option to choose color scheme for charts (#7062)
+* Add data type to Athena query runner (#7112)
+* Add data type to Redshift query runner (#7109)
+* Fix a display order bug in MongoDB Query Runner (#7106)
+* Add the option to take new custom version for Snapshot (#7096)
+* Update certificates for RDS (#7100)
+* Fix columns duplication on MongoDB Query Runner #6640 (#6641)
+* Get data size in memory for better logs (#7090)
+* Adding Evaluate button for alerts to test them (#7032)
+* Add min/max/first selector for alerts (#7076)(#7103)
+* Add support for 'linux/arm64' platforms (#7094)
+* Regressions
+  * Revert "Removed unused configuration class (#6682)" (#7071)
+  * Revert "Adding ability to fix table columns in place (#7019)" (#7131)
+* Dependencies
+  * Fix mismatched poetry version (#7122)
+  * Bump cryptography to 42.0.x & snowflake-connector-python to 3.12.0 (#7097)
+  * Bump webpack from 5.88.2 to 5.94.0 in /viz-lib (#7135)
+  * Bump bootstrap to 3.4.1
+  * Bump sentry-sdk from 1.28.1 to 2.8.0 (#7069)
+  * Bump python-rapidjson to 1.20 (#7126)
+  * Bump elliptic to version 6.5.7 to fix a Dependabot warning (#7120)
+
 ## 24.08.0
 
 * Remove defaults set during schema upgrade/downgrade [\#7068](https://github.com/getredash/redash/pull/7068)  

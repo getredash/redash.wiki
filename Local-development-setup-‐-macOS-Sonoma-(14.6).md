@@ -12,12 +12,16 @@ Use the standard Homebrew installation approach:
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-## Install the MS SQL and MySQL clients
+## Install Chromium, and the MS SQL and MySQL clients
 
 ```
-$ brew install freetds mysql-client
+$ brew install chromium freetds mysql-client
 $ echo '# Add the MySQL client to the path, for Redash' >> ~/.zshrc
 $ echo 'PATH=$PATH:/opt/homebrew/opt/mysql-client/bin' >> ~/.zshrc
+$ echo '' >> ~/.zshrc
+$ echo '# Instruct Puppeteer to use the version of Chromium installed by Homebrew, for Redash' >> ~/.zshrc
+$ echo 'export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true' >> ~/.zshrc
+$ echo 'export PUPPETEER_EXECUTABLE_PATH="/opt/homebrew/bin/chromium"' >> ~/.zshrc
 ```
 
 ## Install asdf
@@ -60,6 +64,7 @@ Probably just need to follow the Debian 12 install approach from here onwards?
 * Installing the Python dependencies for Redash throws errors.  Looks like some missing prerequisites?
   * ~MySQL client library~. Fixed
   * ~MS SQL Server client library (pymssql)~. Fixed
+  * ~When running `yarn`, [Puppeteer errors out about Chromium not having an available arm64 build](https://github.com/getredash/redash/issues/6885)~.  Initial `yarn` problem is fixed, though it's not clear if further work is needed for (say) Cypress to run correctly.
   * What else?
 
 Further stuff is TBD

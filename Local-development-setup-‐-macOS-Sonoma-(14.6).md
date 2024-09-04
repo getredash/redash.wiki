@@ -12,10 +12,10 @@ Use the standard Homebrew installation approach:
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-## Install Chromium, and the MS SQL and MySQL clients
+## Install Chromium, the MS SQL and MySQL clients, and pwgen
 
 ```
-$ brew install chromium freetds mysql-client
+$ brew install chromium freetds mysql-client pwgen
 $ echo '# Add the MySQL client to the path, for Redash' >> ~/.zshrc
 $ echo 'PATH=$PATH:/opt/homebrew/opt/mysql-client/bin' >> ~/.zshrc
 $ echo '' >> ~/.zshrc

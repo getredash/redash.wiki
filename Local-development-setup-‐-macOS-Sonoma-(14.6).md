@@ -12,10 +12,10 @@ Use the standard Homebrew installation approach:
 $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-## Install the MySQL client
+## Install the MS SQL and MySQL clients
 
 ```
-$ brew install mysql-client
+$ brew install freetds mysql-client
 $ echo '# Add the MySQL client to the path, for Redash' >> ~/.zshrc
 $ echo 'PATH=$PATH:/opt/homebrew/opt/mysql-client/bin' >> ~/.zshrc
 ```
@@ -59,7 +59,7 @@ Probably just need to follow the Debian 12 install approach from here onwards?
 
 * Installing the Python dependencies for Redash throws errors.  Looks like some missing prerequisites?
   * ~MySQL client library~. Fixed
-  * pymssql.  MS SQL Server client library?
+  * ~MS SQL Server client library (pymssql)~. Fixed
   * What else?
 
 Further stuff is TBD

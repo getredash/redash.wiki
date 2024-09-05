@@ -58,3 +58,7 @@ $ docker run hello-world
 ## What next
 
 From here on follow the [Local Development Setup instructions for Debian 12](https://github.com/getredash/redash/wiki/Local-development-setup-%E2%80%90-Debian-12#clone-the-redash-source-code), from the "Clone the Redash source code" step onwards.
+
+That will ensure your local development environment works for Redash development, and all of the Redash tests (including Cypress) should work correctly.
+
+When running through the Cypress tests (as per the page [here](https://github.com/getredash/redash/wiki/Testing-your-changes)), you don't need to install the Debian/Ubuntu dependencies (ie `sudo apt install ...`) mentioned on that page.  The Cypress tests work on macOS without that stuff.

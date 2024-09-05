@@ -46,25 +46,15 @@ Allow Rosetta to be installed during the installation where it asks for confirma
 
 ### Verify docker works
 
+> [!IMPORTANT]
+> The Docker Desktop application needs to be running (even in the background) for `docker`
+> commands to work.
+
 ```
 $ docker run hello-world
 ```
 
 
-## What else?
+## What next
 
-Probably just need to follow the Debian 12 install approach from here onwards?
-
-* Cloning Redash source works
-* Installing Python using asdf works
-* Creating Python virtual environment works
-
-### Problems
-
-* Installing the Python dependencies for Redash throws errors.  Looks like some missing prerequisites?
-  * ~MySQL client library~. Fixed
-  * ~MS SQL Server client library (pymssql)~. Fixed
-  * ~When running `yarn`, [Puppeteer errors out about Chromium not having an available arm64 build](https://github.com/getredash/redash/issues/6885)~.  Initial `yarn` problem is fixed, though it's not clear if further work is needed for (say) Cypress to run correctly.
-  * What else?
-
-Further stuff is TBD
+From here on follow the [Local Development Setup instructions for Debian 12](https://github.com/getredash/redash/wiki/Local-development-setup-%E2%80%90-Debian-12#clone-the-redash-source-code), from the "Clone the Redash source code" step onwards.

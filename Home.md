@@ -19,6 +19,32 @@ We'll likely migrate more user-facing info to the [Redash knowledge base](https:
 * [Testing your changes](https://github.com/getredash/redash/wiki/Testing-your-changes) - Follows on from the local dev setup page, explaining how the Redash tests work and how to run them
 * [The list of our Redash "make" commands](https://github.com/getredash/redash/wiki/The-list-of-Redash-make-commands) - These are used to drive the Redash build and and test processes
 
+#### Redash database structure
+
+As of commit [2ab07f9fc32f574894b59de56a462e9c39833f99](https://github.com/getredash/redash/commit/2ab07f9fc32f574894b59de56a462e9c39833f99) on 7th September 2024.
+
+* [Overall database structure](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-overall_structure)
+* [access_permissions table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-access_permissions-table)
+* [alembic_version table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alembic_version-table)
+* [alert_subscriptions table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alert_subscriptions-table)
+* [alerts table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alerts-table)
+* [api_keys table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-api_keys-table)
+* [changes table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-changes-table)
+* [dashboards table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-dashboards-table)
+* [data_source_groups table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-data_source_groups-table)
+* [data_sources table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-data_sources-table)
+* [events table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-events-table)
+* [favorites table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-favorites-table)
+* [groups table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-groups-table)
+* [notification_destinations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-notification_destinations-table)
+* [organizations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-organizations-table)
+* [queries table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-queries-table)
+* [query_results table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-query_results-table)
+* [query_snippets table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-query_snippets-table)
+* [users table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-users-table)
+* [visualizations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-visualizations-table)
+* [widgets table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-widgets-table)
+
 ### Other
 
 * [Wiki History](https://github.com/getredash/redash/wiki/_history) - See change history for the full wiki

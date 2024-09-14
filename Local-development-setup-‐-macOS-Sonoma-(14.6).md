@@ -16,12 +16,14 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 
 ```
 $ brew install chromium freetds mysql-client pwgen
-$ echo '# Add the MySQL client to the path, for Redash' >> ~/.zshrc
-$ echo 'PATH=$PATH:/opt/homebrew/opt/mysql-client/bin' >> ~/.zshrc
-$ echo '' >> ~/.zshrc
-$ echo '# Instruct Puppeteer to use the version of Chromium installed by Homebrew, for Redash' >> ~/.zshrc
-$ echo 'export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true' >> ~/.zshrc
-$ echo 'export PUPPETEER_EXECUTABLE_PATH="/opt/homebrew/bin/chromium"' >> ~/.zshrc
+$ cat <<EOF >> ~/.zshrc
+# Add the MySQL client to the path, for Redash
+PATH=\$PATH:/opt/homebrew/opt/mysql-client/bin
+
+# Instruct Puppeteer to use the version of Chromium installed by Homebrew, for Redash
+export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+export PUPPETEER_EXECUTABLE_PATH="/opt/homebrew/bin/chromium"
+EOF
 ```
 
 ## Install asdf
@@ -29,9 +31,11 @@ $ echo 'export PUPPETEER_EXECUTABLE_PATH="/opt/homebrew/bin/chromium"' >> ~/.zsh
 ```
 $ brew install coreutils curl git
 $ git clone https://github.com/asdf-vm/asdf.git ~/.asdf --branch v0.14.1
-$ echo '. "$HOME/.asdf/asdf.sh"' >> ~/.zshrc
-$ echo 'fpath=(${ASDF_DIR}/completions $fpath)' >> ~/.zshrc
-$ echo 'autoload -Uz compinit && compinit' >> ~/.zshrc
+$ cat <<EOF >> ~/.zshrc
+. "\$HOME/.asdf/asdf.sh"
+fpath=(\${ASDF_DIR}/completions \$fpath)
+autoload -Uz compinit && compinit
+EOF
 ```
 
 Then start a new terminal session so the above change is active.

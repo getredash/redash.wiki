@@ -26,6 +26,12 @@ export PUPPETEER_EXECUTABLE_PATH="/opt/homebrew/bin/chromium"
 EOF
 ```
 
+### If Chromium is not running properly, please see the following to reinstall it:
+```
+$ brew rm --cask chromium
+$ brew install --cask chromium --no-quarantin
+```
+
 ## Install asdf
 
 ```

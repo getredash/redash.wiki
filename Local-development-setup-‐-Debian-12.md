@@ -60,8 +60,8 @@ $ cd redash
 
 ```
 $ asdf plugin add python
-$ asdf install python 3.10.14
-$ asdf local python 3.10.14
+$ asdf install python 3.10.15
+$ asdf local python 3.10.15
 ```
 
 ## Create a Python virtual environment

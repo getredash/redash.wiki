@@ -45,6 +45,10 @@ As of commit [2ab07f9fc32f574894b59de56a462e9c39833f99](https://github.com/getre
 * [visualizations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-visualizations-table)
 * [widgets table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-widgets-table)
 
+### For Redash Project Admins
+
+* [Checklist to follow when creating new Redash releases](https://github.com/getredash/redash/wiki/New-version-release-checklist)
+
 ### Other
 
 * [Wiki History](https://github.com/getredash/redash/wiki/_history) - See change history for the full wiki

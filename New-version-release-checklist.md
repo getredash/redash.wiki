@@ -7,6 +7,8 @@ This page is a checklist of the steps the project admins follow when creating a 
 
 * [ ] Create a release branch, so we can add minor patches over time if needed
 
+* [ ] Create the new Release in the GitHub Releases system (and might as well copy the changelog from CHANGELOG.md?)
+
 * [ ] Ensure an appropriately named Docker image exists on Docker Hub
 
 * [ ] Update appropriate pages on Redash website to mention it directly

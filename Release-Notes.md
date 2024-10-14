@@ -1,3 +1,18 @@
+## 24.10.0
+
+* Get rid of the strange looking 0 following "Running..." and "runtime" (#7099)
+* Automatically remove orphans when running make up (#7164)
+* Update `make up` to automatically initialize the db (#7161)
+* Better error msg for token validation (#7159)
+* Add REDASH_HOST to the docker compose file (#7157)
+* Make schema refresh timeout configurable via env var (#7114)
+* Dependencies 
+  * Update pymssql to fix some problems with macOS ARM64 (`2.3.1`) (#7140)
+  * Bump body-parser from 1.20.1 to 1.20.3 (#7156)
+  * Bump express from 4.19.2 to 4.21.0 (#7155)
+  * Bump path-to-regexp from 3.2.0 to 3.3.0 (#7154)
+  * Bump dompurify from 2.0.17 to 2.5.4 in /viz-lib (#7163)
+
 ## 24.09.0
 
 * Add option to choose color scheme for charts (#7062)

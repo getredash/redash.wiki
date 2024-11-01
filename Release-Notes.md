@@ -1,3 +1,20 @@
+## 24.11.0
+
+* Alerts: don't crash when there is no data (#7208)
+* Fix issue with scheduled queries (#7111)
+* Correctly rehash queries in a migration (#7184)
+* Use correct redis connection (#7077)
+* Fix RQ wrongly moving jobs to FailedJobRegistry (#7186)
+* Build/Test
+  * Move restyled to a github action (#7191)
+  * Docker build: use heredoc for multi-line actions (#7210)
+* Dependencies
+  * Bump cryptography from 42.0.8 to 43.0.1 (#7205)
+  * Bump http-proxy-middleware from 2.0.6 to 2.0.7 (#7204)
+  * Bump snowflake-connector-python from 3.12.0 to 3.12.3 (#7203)
+  * Bump restrictedpython from 6.2 to 7.3 (#7181)
+  * Bump elliptic from 6.5.7 to 6.6.0 (#7214)
+
 ## 24.10.0
 
 * Get rid of the strange looking 0 following "Running..." and "runtime" (#7099)

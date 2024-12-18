@@ -6,6 +6,10 @@ We'll likely migrate more user-facing info to the [Redash knowledge base](https:
 
 ---
 
+### For everyone
+
+* [Release notes](https://github.com/getredash/redash/wiki/Release-Notes) - Releases notes for each of the monthly snapshots
+
 ### For users
 
 * [Installing the Redash preview version](https://github.com/getredash/redash/wiki/Using-Redash-%60preview%60) - How to install the `preview` version of Redash

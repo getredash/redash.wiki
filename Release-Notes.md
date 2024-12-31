@@ -1,3 +1,9 @@
+## 24.12.0
+
+* Replace ptvsd with debugpy to match modern VS Code (#7234)
+* Alerts: Only evaluate the next state if there's a value (#7222)
+* Bring back version check & beacon reporting (#7211)
+
 ## 24.11.0
 
 * Alerts: don't crash when there is no data (#7208)

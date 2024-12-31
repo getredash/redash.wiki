@@ -1,3 +1,16 @@
+## 25.01.0
+
+* Support result reuse in Athena data sources (#7202)
+* Handle the case when query runner configuration is an empty dict (#7258)
+* BigQuery: add date, datetime type mapping (#7252)
+* Build/Test
+  * Create workflow trigger for publishing release image (#7259)
+* Dependencies
+  * Bump actions/upload-artifact from v3 to v4 (#7266)
+  * Bump jinja2 from 3.1.4 to 3.1.5 (#7262)
+  * Bump nanoid from 3.3.6 to 3.3.8 (#7249)
+  * Bump to paramiko-3.4.1 (#7240)
+
 ## 24.12.0
 
 * Replace ptvsd with debugpy to match modern VS Code (#7234)
@@ -154,7 +167,7 @@
 
 ## 24.03.0
 
-- Publish preview Docker image when release candidate is tagged [#6787](https://github.com/getredash/redash/pull/6787) [#6789](https://github.com/getredash/redash/pull/6787)
+- Publish preview Docker image when release candidate is tagged [#6787](https://github.com/getredash/redash/pull/6787) [#6789](https://github.com/getredash/redash/pull/6787)Update
 
 ## 24.02.0
 

@@ -1,78 +1,78 @@
 ## 25.01.0
 
-* Support result reuse in Athena data sources (#7202)
-* Handle the case when query runner configuration is an empty dict (#7258)
-* BigQuery: add date, datetime type mapping (#7252)
+* Support result reuse in Athena data sources ([\#7202](https://github.com/getredash/redash/pull/7202))
+* Handle the case when query runner configuration is an empty dict ([\#7258](https://github.com/getredash/redash/pull/7258))
+* BigQuery: add date, datetime type mapping ([\#7252](https://github.com/getredash/redash/pull/7252))
 * Build/Test
-  * Create workflow trigger for publishing release image (#7259)
+  * Create workflow trigger for publishing release image ([\#7259](https://github.com/getredash/redash/pull/7259))
 * Dependencies
-  * Bump actions/upload-artifact from v3 to v4 (#7266)
-  * Bump jinja2 from 3.1.4 to 3.1.5 (#7262)
-  * Bump nanoid from 3.3.6 to 3.3.8 (#7249)
-  * Bump to paramiko-3.4.1 (#7240)
+  * Bump actions/upload-artifact from v3 to v4 ([\#7266](https://github.com/getredash/redash/pull/7266))
+  * Bump jinja2 from 3.1.4 to 3.1.5 ([\#7262](https://github.com/getredash/redash/pull/7262))
+  * Bump nanoid from 3.3.6 to 3.3.8 ([\#7249](https://github.com/getredash/redash/pull/7249))
+  * Bump to paramiko-3.4.1 ([\#7240](https://github.com/getredash/redash/pull/7240))
 
 ## 24.12.0
 
-* Replace ptvsd with debugpy to match modern VS Code (#7234)
-* Alerts: Only evaluate the next state if there's a value (#7222)
-* Bring back version check & beacon reporting (#7211)
+* Replace ptvsd with debugpy to match modern VS Code ([\#7234](https://github.com/getredash/redash/pull/7234))
+* Alerts: Only evaluate the next state if there's a value ([\#7222](https://github.com/getredash/redash/pull/7222))
+* Bring back version check & beacon reporting ([\#7211](https://github.com/getredash/redash/pull/7211))
 
 ## 24.11.0
 
-* Alerts: don't crash when there is no data (#7208)
-* Fix issue with scheduled queries (#7111)
-* Correctly rehash queries in a migration (#7184)
-* Use correct redis connection (#7077)
-* Fix RQ wrongly moving jobs to FailedJobRegistry (#7186)
+* Alerts: don't crash when there is no data ([\#7208](https://github.com/getredash/redash/pull/7208))
+* Fix issue with scheduled queries ([\#7111](https://github.com/getredash/redash/pull/7111))
+* Correctly rehash queries in a migration ([\#7184](https://github.com/getredash/redash/pull/7184))
+* Use correct redis connection ([\#7077](https://github.com/getredash/redash/pull/7077))
+* Fix RQ wrongly moving jobs to FailedJobRegistry ([\#7186](https://github.com/getredash/redash/pull/7186))
 * Build/Test
-  * Move restyled to a github action (#7191)
-  * Docker build: use heredoc for multi-line actions (#7210)
+  * Move restyled to a github action ([\#7191](https://github.com/getredash/redash/pull/7191))
+  * Docker build: use heredoc for multi-line actions ([\#7210](https://github.com/getredash/redash/pull/7210))
 * Dependencies
-  * Bump cryptography from 42.0.8 to 43.0.1 (#7205)
-  * Bump http-proxy-middleware from 2.0.6 to 2.0.7 (#7204)
-  * Bump snowflake-connector-python from 3.12.0 to 3.12.3 (#7203)
-  * Bump restrictedpython from 6.2 to 7.3 (#7181)
-  * Bump elliptic from 6.5.7 to 6.6.0 (#7214)
+  * Bump cryptography from 42.0.8 to 43.0.1 ([\#7205](https://github.com/getredash/redash/pull/7205))
+  * Bump http-proxy-middleware from 2.0.6 to 2.0.7 ([\#7204](https://github.com/getredash/redash/pull/7204))
+  * Bump snowflake-connector-python from 3.12.0 to 3.12.3 ([\#7203](https://github.com/getredash/redash/pull/7203))
+  * Bump restrictedpython from 6.2 to 7.3 ([\#7181](https://github.com/getredash/redash/pull/7181))
+  * Bump elliptic from 6.5.7 to 6.6.0 ([\#7214](https://github.com/getredash/redash/pull/7214))
 
 ## 24.10.0
 
-* Get rid of the strange looking 0 following "Running..." and "runtime" (#7099)
-* Automatically remove orphans when running make up (#7164)
-* Update `make up` to automatically initialize the db (#7161)
-* Better error msg for token validation (#7159)
-* Add REDASH_HOST to the docker compose file (#7157)
-* Make schema refresh timeout configurable via env var (#7114)
+* Get rid of the strange looking 0 following "Running..." and "runtime" ([\#7099](https://github.com/getredash/redash/pull/7099))
+* Automatically remove orphans when running make up ([\#7164](https://github.com/getredash/redash/pull/7164))
+* Update `make up` to automatically initialize the db ([\#7161](https://github.com/getredash/redash/pull/7161))
+* Better error msg for token validation ([\#7159](https://github.com/getredash/redash/pull/7159))
+* Add REDASH_HOST to the docker compose file ([\#7157](https://github.com/getredash/redash/pull/7157))
+* Make schema refresh timeout configurable via env var ([\#7114](https://github.com/getredash/redash/pull/7114))
 * Dependencies 
-  * Update pymssql to fix some problems with macOS ARM64 (`2.3.1`) (#7140)
-  * Bump body-parser from 1.20.1 to 1.20.3 (#7156)
-  * Bump express from 4.19.2 to 4.21.0 (#7155)
-  * Bump path-to-regexp from 3.2.0 to 3.3.0 (#7154)
-  * Bump dompurify from 2.0.17 to 2.5.4 in /viz-lib (#7163)
+  * Update pymssql to fix some problems with macOS ARM64 (`2.3.1`) ([\#7140](https://github.com/getredash/redash/pull/7140))
+  * Bump body-parser from 1.20.1 to 1.20.3 ([\#7156](https://github.com/getredash/redash/pull/7156))
+  * Bump express from 4.19.2 to 4.21.0 ([\#7155](https://github.com/getredash/redash/pull/7155))
+  * Bump path-to-regexp from 3.2.0 to 3.3.0 ([\#7154](https://github.com/getredash/redash/pull/7154))
+  * Bump dompurify from 2.0.17 to 2.5.4 in /viz-lib ([\#7163](https://github.com/getredash/redash/pull/7163))
 
 ## 24.09.0
 
-* Add option to choose color scheme for charts (#7062)
-* Add data type to Athena query runner (#7112)
-* Add data type to Redshift query runner (#7109)
-* Fix a display order bug in MongoDB Query Runner (#7106)
-* Add the option to take new custom version for Snapshot (#7096)
-* Update certificates for RDS (#7100)
-* Fix columns duplication on MongoDB Query Runner #6640 (#6641)
-* Get data size in memory for better logs (#7090)
-* Adding Evaluate button for alerts to test them (#7032)
-* Add min/max/first selector for alerts (#7076)(#7103)
-* Add support for 'linux/arm64' platforms (#7094)
+* Add option to choose color scheme for charts ([\#7062](https://github.com/getredash/redash/pull/7062))
+* Add data type to Athena query runner ([\#7112](https://github.com/getredash/redash/pull/7112))
+* Add data type to Redshift query runner ([\#7109](https://github.com/getredash/redash/pull/7109))
+* Fix a display order bug in MongoDB Query Runner ([\#7106](https://github.com/getredash/redash/pull/7106))
+* Add the option to take new custom version for Snapshot ([\#7096](https://github.com/getredash/redash/pull/7096))
+* Update certificates for RDS ([\#7100](https://github.com/getredash/redash/pull/7100))
+* Fix columns duplication on MongoDB Query Runner [\#6640](https://github.com/getredash/redash/pull/6640) ([\#6641](https://github.com/getredash/redash/pull/6641))
+* Get data size in memory for better logs ([\#7090](https://github.com/getredash/redash/pull/7090))
+* Adding Evaluate button for alerts to test them ([\#7032](https://github.com/getredash/redash/pull/7032))
+* Add min/max/first selector for alerts ([\#7076](https://github.com/getredash/redash/pull/7076))([\#7103](https://github.com/getredash/redash/pull/7103))
+* Add support for 'linux/arm64' platforms ([\#7094](https://github.com/getredash/redash/pull/7094))
 * Regressions
-  * Revert "Removed unused configuration class (#6682)" (#7071)
-  * Revert "Adding ability to fix table columns in place (#7019)" (#7131)
+  * Revert "Removed unused configuration class ([\#6682](https://github.com/getredash/redash/pull/6682))" ([\#7071](https://github.com/getredash/redash/pull/7071))
+  * Revert "Adding ability to fix table columns in place ([\#7019](https://github.com/getredash/redash/pull/7019))" ([\#7131](https://github.com/getredash/redash/pull/7131))
 * Dependencies
-  * Fix mismatched poetry version (#7122)
-  * Bump cryptography to 42.0.x & snowflake-connector-python to 3.12.0 (#7097)
-  * Bump webpack from 5.88.2 to 5.94.0 in /viz-lib (#7135)
+  * Fix mismatched poetry version ([\#7122](https://github.com/getredash/redash/pull/7122))
+  * Bump cryptography to 42.0.x & snowflake-connector-python to 3.12.0 ([\#7097](https://github.com/getredash/redash/pull/7097))
+  * Bump webpack from 5.88.2 to 5.94.0 in /viz-lib ([\#7135](https://github.com/getredash/redash/pull/7135))
   * Bump bootstrap to 3.4.1
-  * Bump sentry-sdk from 1.28.1 to 2.8.0 (#7069)
-  * Bump python-rapidjson to 1.20 (#7126)
-  * Bump elliptic to version 6.5.7 to fix a Dependabot warning (#7120)
+  * Bump sentry-sdk from 1.28.1 to 2.8.0 ([\#7069](https://github.com/getredash/redash/pull/7069))
+  * Bump python-rapidjson to 1.20 ([\#7126](https://github.com/getredash/redash/pull/7126))
+  * Bump elliptic to version 6.5.7 to fix a Dependabot warning ([\#7120](https://github.com/getredash/redash/pull/7120))
 
 ## 24.08.0
 

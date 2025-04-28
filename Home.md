@@ -1,71 +1,58 @@
-# Welcome to the ReDash Project!
+This wiki has been (re)enabled on 27th June 2023.
 
+Feel free to use it as a place to put Redash related info, development tips and notes, and in-progress documentation as needed.
 
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+We'll likely migrate more user-facing info to the [Redash knowledge base](https://redash.io/help/) over time, but this wiki should be good enough for notes and similar as-is. :smile:
 
-  <h1>We're a small team building open-source for everyone</h1>
+---
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+### For everyone
 
-  <h1>💸 Why we need help</h1>
+* [Release notes](https://github.com/getredash/redash/wiki/Release-Notes) - Releases notes for each of the monthly snapshots
 
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
+### For users
 
-  <h1> Support us if you can</h1>
+* [Installing the Redash preview version](https://github.com/getredash/redash/wiki/Using-Redash-%60preview%60) - How to install the `preview` version of Redash
+* [How to add the first user without using the web interface](https://github.com/getredash/redash/wiki/How-to-add-the-first-user-(Admin)-to-Redash-without-using-the-web-interface) - Useful if you want to create the first user directly using SQL
 
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
+### For developers
 
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
+* [Local development setup - macOS](https://github.com/getredash/redash/wiki/Local-development-setup-%E2%80%90-macOS-Sonoma-(14.6)) - How to set up macOS for developing Redash
+* [Local development setup - Debian 12](https://github.com/getredash/redash/wiki/Local-development-setup-%E2%80%90-Debian-12) - How to set up a Debian 12 desktop for developing Redash
+* [Local development setup - Ubuntu](https://github.com/getredash/redash/wiki/Local-development-setup) - How to set up an Ubuntu 20.04 desktop, for Redash development purposes
+* [Testing your changes](https://github.com/getredash/redash/wiki/Testing-your-changes) - Follows on from the local dev setup page, explaining how the Redash tests work and how to run them
+* [The list of our Redash "make" commands](https://github.com/getredash/redash/wiki/The-list-of-Redash-make-commands) - These are used to drive the Redash build and and test processes
 
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+#### Redash database structure
 
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
+As of commit [2ab07f9fc32f574894b59de56a462e9c39833f99](https://github.com/getredash/redash/commit/2ab07f9fc32f574894b59de56a462e9c39833f99) on 7th September 2024.
 
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+* [Overall database structure](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-overall_structure)
+* [access_permissions table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-access_permissions-table)
+* [alembic_version table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alembic_version-table)
+* [alert_subscriptions table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alert_subscriptions-table)
+* [alerts table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-alerts-table)
+* [api_keys table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-api_keys-table)
+* [changes table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-changes-table)
+* [dashboards table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-dashboards-table)
+* [data_source_groups table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-data_source_groups-table)
+* [data_sources table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-data_sources-table)
+* [events table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-events-table)
+* [favorites table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-favorites-table)
+* [groups table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-groups-table)
+* [notification_destinations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-notification_destinations-table)
+* [organizations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-organizations-table)
+* [queries table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-queries-table)
+* [query_results table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-query_results-table)
+* [query_snippets table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-query_snippets-table)
+* [users table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-users-table)
+* [visualizations table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-visualizations-table)
+* [widgets table](https://github.com/getredash/redash/wiki/Redash-database-structure-‐-widgets-table)
 
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+### For Redash Project Admins
 
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
+* [Checklist to follow when creating new Redash releases](https://github.com/getredash/redash/wiki/New-version-release-checklist)
 
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
+### Other
 
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
-
-
-
-
-
-
-
-
-
-
-
-
-
---------------------------
+* [Wiki History](https://github.com/getredash/redash/wiki/_history) - See change history for the full wiki

@@ -84,9 +84,14 @@ Install Redash's Python dependencies into the virtual environment:
 ```
 (redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
 (redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
-(redashvenv1) $ pip3 install poetry && poetry install --only main,all_ds,dev
+(redashvenv1) $ pip3 install poetry==1.8.5 && poetry install --only main,all_ds,dev
 (redashvenv1) $ pre-commit install
 ```
+
+> **Note**  
+> Redash requires **Poetry version 1.8.5** when working with the `pyproject.toml` file.  
+> This specific version ensures compatibility when generating or updating the `poetry.lock` file.  
+> Using a different version may cause unexpected differences or dependency conflicts.
 
 ## Install and set the version of NodeJS to use
 

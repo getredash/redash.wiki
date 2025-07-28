@@ -1,3 +1,37 @@
+## 25.07.0
+* Sort Dashboard and Query tags by name([#7484](https://github.com/getredash/redash/pull/7484))
+* Add migration to set default alert selector([#7475](https://github.com/getredash/redash/pull/7475))
+* Make refresh cookie name configurable([#7473](https://github.com/getredash/redash/pull/7473))
+* Make NULL values visible([#7439](https://github.com/getredash/redash/pull/7439))
+* Fix: saving empty query with auto limit crashes([#7430](https://github.com/getredash/redash/pull/7430))
+* Push image using DOCKER_REPOSITORY([#7428](https://github.com/getredash/redash/pull/7428))
+* Update assertion method in JSON dumps test([#7424](https://github.com/getredash/redash/pull/7424))
+* Add translate="no" to html tag to prevent redash from translating and crashing([#7421](https://github.com/getredash/redash/pull/7421))
+* Update Azure Data Explorer query runner to latest version([#7411](https://github.com/getredash/redash/pull/7411))
+* Use 12-column layout for dashboard grid([#7396](https://github.com/getredash/redash/pull/7396))
+* Change BigQuery super class from BaseQueryRunner to BaseSQLQueryRunner([#7378](https://github.com/getredash/redash/pull/7378))
+* Upgrade prettier version to the same version that CI is using([#7367](https://github.com/getredash/redash/pull/7367))
+* Fix table item list ordering([#7366](https://github.com/getredash/redash/pull/7366))
+* Fix to make "show data labels" works([#7363](https://github.com/getredash/redash/pull/7363))
+* Upgrade plotly.js to version 2 to fix the UI crashing issue(#7359](https://github.com/getredash/redash/pull/7359))
+* TiDB: Exclude INFORMATION_SCHEMA([#7352](https://github.com/getredash/redash/pull/7352))
+* Sanitize NaN, Infinite, -Infinite causing error when saving as PostgreSQL JSON([#7348](https://github.com/getredash/redash/pull/7348))
+* Fix UnboundLocalError when checking alerts for query([#7346](https://github.com/getredash/redash/pull/7346))
+* BigQuery: Avoid too long(10 seconds) interval for bigquery api to get results([#7342](https://github.com/getredash/redash/pull/7342))
+* Add NULLS LAST option for query list ordering([#7341](https://github.com/getredash/redash/pull/7341))
+* TypeScript sourcemap for viz-lib([#7336](https://github.com/getredash/redash/pull/7336))
+* Fix the issue that chart(scatter, bubble, line...) having data with same x-value have wrong y-value([#7330](https://github.com/getredash/redash/pull/7330))
+* Partiallly Revert "Remove workaround from check_csrf() (#6919)" ([#7327](https://github.com/getredash/redash/pull/7327))
+* Make autocomplete always available([#7326](https://github.com/getredash/redash/pull/7326))
+* Include Plotly.js localization([#7323](https://github.com/getredash/redash/pull/7323))
+* Use absolute path for image resources([#7322](https://github.com/getredash/redash/pull/7322))
+* Build/Test
+  * Require vars.DOCKER_REPOSITORY to publish image([#7400](https://github.com/getredash/redash/pull/7400))
+  * ci: snapshot only on default branch([#7355](https://github.com/getredash/redash/pull/7355))
+  * Push by tag name for Docker repository "redash"([#7321](https://github.com/getredash/redash/pull/7321))
+* Dependencies
+  * Bump tar-fs from 2.1.1 to 2.1.2([#7385](https://github.com/getredash/redash/pull/7385))
+
 ## 25.01.0
 
 * Support result reuse in Athena data sources ([\#7202](https://github.com/getredash/redash/pull/7202))

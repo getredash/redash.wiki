@@ -13,7 +13,7 @@
 * Upgrade prettier version to the same version that CI is using([#7367](https://github.com/getredash/redash/pull/7367))
 * Fix table item list ordering([#7366](https://github.com/getredash/redash/pull/7366))
 * Fix to make "show data labels" works([#7363](https://github.com/getredash/redash/pull/7363))
-* Upgrade plotly.js to version 2 to fix the UI crashing issue(#7359](https://github.com/getredash/redash/pull/7359))
+* Upgrade plotly.js to version 2 to fix the UI crashing issue([#7359](https://github.com/getredash/redash/pull/7359))
 * TiDB: Exclude INFORMATION_SCHEMA([#7352](https://github.com/getredash/redash/pull/7352))
 * Sanitize NaN, Infinite, -Infinite causing error when saving as PostgreSQL JSON([#7348](https://github.com/getredash/redash/pull/7348))
 * Fix UnboundLocalError when checking alerts for query([#7346](https://github.com/getredash/redash/pull/7346))

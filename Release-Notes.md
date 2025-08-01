@@ -1,4 +1,8 @@
 ## 25.08.0
+
+* MongoDB: fix for empty username/password (Issue #7486) ([#7487](https://github.com/getredash/redash/pull/7487))
+* clickhouse: display data types ([#7490](https://github.com/getredash/redash/pull/7490))
+* Clickhouse: do not display INFORMATION_SCHEMA tables ([#7489](https://github.com/getredash/redash/pull/7489))
 * Sort Dashboard and Query tags by name([#7484](https://github.com/getredash/redash/pull/7484))
 * Add migration to set default alert selector([#7475](https://github.com/getredash/redash/pull/7475))
 * Make refresh cookie name configurable([#7473](https://github.com/getredash/redash/pull/7473))

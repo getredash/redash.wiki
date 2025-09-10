@@ -84,6 +84,15 @@ Install Redash's Python dependencies into the virtual environment:
 ```
 (redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
 (redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
+(redashvenv1) $ pip3 install poetry && poetry install --only main,all_ds,dev
+(redashvenv1) $ pre-commit install
+```
+
+## Install Poetry 1.8.5 (Optional) Redash < 25.1.0
+
+```
+(redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
+(redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
 (redashvenv1) $ pip3 install poetry==1.8.5 && poetry install --only main,all_ds,dev
 (redashvenv1) $ pre-commit install
 ```

@@ -69,17 +69,6 @@ $ cd redash
 $ yarn
 ```
 
-## Install Poetry 1.8.5 (Optional)
-
-```
-$ curl -sSL https://install.python-poetry.org | POETRY_VERSION=1.8.5 python3 -
-```
-
-> **Note**  
-> Redash requires **Poetry version 1.8.5** when working with the `pyproject.toml` file.  
-> This specific version ensures compatibility when generating or updating the `poetry.lock` file.  
-> Using a different version may cause unexpected differences or dependency conflicts.
-
 # Compile and build
 
 Redash uses [GNU Make](https://www.gnu.org/software/make/) to run things, so if you're not sure about something it's often a good idea to take a look over the [Makefile](https://github.com/getredash/redash/blob/master/Makefile) which can help. :smile:

@@ -163,7 +163,7 @@ With that done, install the rest of the Python dependencies:
 ```
 (redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
 (redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
-(redashvenv1) $ pip3 install poetry
+(redashvenv1) $ pip3 install poetry==2.1.4
 (redashvenv1) $ poetry install --only main,all_ds,dev
 ```
 

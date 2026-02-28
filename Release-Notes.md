@@ -1,3 +1,70 @@
+## 26.03.0
+
+* Fix regular expression warning ([#7650](https://github.com/getredash/redash/pull/7650))
+* Update Python version to 3.13 ([#7636](https://github.com/getredash/redash/pull/7636))
+* Add last 2 years, last 3 years to the Date Range list ([#7635](https://github.com/getredash/redash/pull/7635))
+* Update plotly.js to 3.3.1, react-pivottable to 0.11.0 ([#7634](https://github.com/getredash/redash/pull/7634))
+* Add pivot chart ([#7632](https://github.com/getredash/redash/pull/7632))
+* Aggregate y value for same x ([#7631](https://github.com/getredash/redash/pull/7631))
+* cli: add --json option to users list command ([#7624](https://github.com/getredash/redash/pull/7624))
+* Update packages for compatibility with setuptools 82 ([#7622](https://github.com/getredash/redash/pull/7622))
+* Fix Elasticsearch connector configuration key mismatch ([#7607](https://github.com/getredash/redash/pull/7607))
+* Support ipv6 for server in ipv6-only kubernetes cluster ([#7596](https://github.com/getredash/redash/pull/7596))
+* fix(destinations): Handle unicode characters in webhook notifications ([#7586](https://github.com/getredash/redash/pull/7586))
+* Add lineShape option for Line and Area charts ([#7582](https://github.com/getredash/redash/pull/7582))
+* Feature/catch notsupported exception ([#7573](https://github.com/getredash/redash/pull/7573))
+* Enhance dashboard parameter handling: persist updated values and apply saved parameters ([#7570](https://github.com/getredash/redash/pull/7570))
+* Update queries.latest_query_data on save ([#7560](https://github.com/getredash/redash/pull/7560))
+* Correct custom chart help text: use newPlot() ([#7557](https://github.com/getredash/redash/pull/7557))
+* SchemaBrowser: on column comment tooltip, show newlines correctly ([#7552](https://github.com/getredash/redash/pull/7552))
+* Query Serach: avoid concurrent search API request ([#7551](https://github.com/getredash/redash/pull/7551))
+* Advanced query search syntax for multi byte search ([#7546](https://github.com/getredash/redash/pull/7546))
+* Make details visualization configurable ([#7535](https://github.com/getredash/redash/pull/7535))
+* Update ace-builds/react-ace to the latest versions ([#7532](https://github.com/getredash/redash/pull/7532))
+* Fix/too many history replace state ([#7530](https://github.com/getredash/redash/pull/7530))
+* Add range slider to the chart ([#7525](https://github.com/getredash/redash/pull/7525))
+* Add "Missing and NULL values" option to scatter chart ([#7523](https://github.com/getredash/redash/pull/7523))
+* fix: webpack missing source-map warning for @plotly/msgbox-gl ([#7522](https://github.com/getredash/redash/pull/7522))
+* keep ordering on search ([#7520](https://github.com/getredash/redash/pull/7520))
+* Fix: null is not shown for text with "Allow HTML content" ([#7519](https://github.com/getredash/redash/pull/7519))
+* Fix stacking bar chart ([#7516](https://github.com/getredash/redash/pull/7516))
+* Update plotly.js to 3.1.0 ([#7514](https://github.com/getredash/redash/pull/7514))
+* Update Poetry to 2.1.4 ([#7509](https://github.com/getredash/redash/pull/7509))
+* Update from webpack4 to webpack5 ([#7507](https://github.com/getredash/redash/pull/7507))
+* Allow HTTP request line more than 4096 bytes ([#7506](https://github.com/getredash/redash/pull/7506))
+* Add "Last 10 years" option for dynamic date range ([#7422](https://github.com/getredash/redash/pull/7422))
+* Make favorite queries/dashboard order by starred at(favorited at) ([#7351](https://github.com/getredash/redash/pull/7351))
+* Fix height for mobile safari not to overlap URL bar ([#7334](https://github.com/getredash/redash/pull/7334))
+* Multi-org: format base path, not including protocol ([#7260](https://github.com/getredash/redash/pull/7260))
+* PostgreSQL
+  * PostgreSQL: Rely on information_schema.columns for views and foreign tables ([#7521](https://github.com/getredash/redash/pull/7521))
+  * PostgreSQL: allow connection parameters to be specified ([#7579](https://github.com/getredash/redash/pull/7579))
+  * changed pg.py has_privileges function to include special characters a… ([#7574](https://github.com/getredash/redash/pull/7574))
+  * Use standard PostgreSQL image and drop clean-all target ([#7555](https://github.com/getredash/redash/pull/7555))
+* MySQL
+  * MySQL: add column type, comment, and table comment on Schema Browser ([#7544](https://github.com/getredash/redash/pull/7544))
+  * Add charset option to RDS MySQL datasource ([#7616](https://github.com/getredash/redash/pull/7616))
+  * fix(mysql): Change default charset to utf8mb4 ([#7615](https://github.com/getredash/redash/pull/7615))
+* BigQuery
+  * BigQuery: show table description tooltip in Schema Browser ([#7543](https://github.com/getredash/redash/pull/7543))
+  * BigQuery: Remove "Job ID" metadata on annotaton to avoid cache misses ([#7541](https://github.com/getredash/redash/pull/7541))
+  * BigQuery: support multiple dataset locations ([#7540](https://github.com/getredash/redash/pull/7540))
+  * BigQuery: show column description(comment) on Schema Browser ([#7538](https://github.com/getredash/redash/pull/7538))
+* DuckDB
+  * Add duckdb support ([#7548](https://github.com/getredash/redash/pull/7548))
+  * duckdb: Show catalog (database) where applicable (e.g. Motherduck) ([#7599](https://github.com/getredash/redash/pull/7599))
+* Trino
+  * Serialize Trino ROW types as JSON objects with field names ([#7644](https://github.com/getredash/redash/pull/7644))
+  * added passing client_tags option to Trino plugin ([#7633](https://github.com/getredash/redash/pull/7633))
+  * Add impersonation option in trino datasource ([#7605](https://github.com/getredash/redash/pull/7605))
+* DB2
+  * Add ibm-db package to enable DB2 as datasource: ([#7581](https://github.com/getredash/redash/pull/7581))
+* Jira
+  * Update jql.py (jira datasource) to use jira api v3 updated. ([#7527](https://github.com/getredash/redash/pull/7527))
+* Snowflake
+  * Add private_key auth method to snowflake query runner ([#7371](https://github.com/getredash/redash/pull/7371))
+
+
 ## 25.08.0
 
 * MongoDB: fix for empty username/password (Issue #7486) ([#7487](https://github.com/getredash/redash/pull/7487))

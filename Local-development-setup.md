@@ -41,15 +41,22 @@ $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bas
 Now log out of your desktop, then back in again, for the group change to become effective and nvm to be available
 
 
-## Install NodeJS version 18
+## Install NodeJS version 24
 
 ```
-$ nvm install --lts 18
-$ nvm alias default 18
-$ nvm use 18
+nvm install --lts 24
+nvm alias default 24
+nvm use 24
+# Or, if you are using nodenv:
+# nodenv install 24.14.0
+# nodenv local 24.14.0
+
+npm install -g pnpm@10.30.3
+hash -r
+pnpm install
 ```
 
-Confirm version 18 of NodeJS is active:
+Confirm version 24 of NodeJS is active:
 
 ```
 $ nvm list

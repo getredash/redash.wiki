@@ -50,10 +50,6 @@ nvm use 24
 # Or, if you are using nodenv:
 # nodenv install 24.14.0
 # nodenv local 24.14.0
-
-npm install -g pnpm@10.30.3
-hash -r
-pnpm install
 ```
 
 Confirm version 24 of NodeJS is active:
@@ -62,10 +58,11 @@ Confirm version 24 of NodeJS is active:
 $ nvm list
 ```
 
-## Install Yarn 1.x
+## Install pnpm
 
 ```
-$ npm install -g yarn@1.22.22
+$ npm install -g pnpm@10.30.3
+$ hash -r
 ```
 
 ## Clone the Redash source code and install the NodeJS dependencies
@@ -73,7 +70,7 @@ $ npm install -g yarn@1.22.22
 ```
 $ git clone https://github.com/getredash/redash
 $ cd redash
-$ yarn
+$ pnpm install
 ```
 
 # Compile and build

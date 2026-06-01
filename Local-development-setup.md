@@ -1,8 +1,8 @@
 ## Requirements
 
-This document is being written on an Ubuntu 22.04 desktop, so the instructions may need some adjustment on other distributions (etc).
+This document is being written on an Ubuntu 24.04 desktop, so the instructions may need some adjustment on other distributions (etc).
 
-Ubuntu 22.04 uses Python 3.10, so that's the version of Python we'll be using (where it's needed).
+Ubuntu 24.04 uses Python 3.12, so that's the version of Python we'll be using (where it's needed).
 
 ### Windows WSL2
 

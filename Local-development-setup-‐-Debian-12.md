@@ -69,23 +69,25 @@ $ asdf local python 3.10.15
 This ensures any Python libraries we install only affect the virtual environment, not the whole system:
 
 ```
-$ python3 -m venv ~/redashvenv1
-$ source ~/redashvenv1/bin/activate
+$ python3 -m venv .venv
+$ source .venv/bin/activate
 ```
 
 > [!NOTE] 
 > When the Python virtual environment is active in your session, it changes the prompt to look like this:
 > ```
-> (redashvenv1) $
+> (.venv) $
 > ```
+> Creating the virtual environment as `.venv` in the project root lets `uv` find and use it automatically.
 
-Install Redash's Python dependencies into the virtual environment:
+Install Redash's Python dependencies into the virtual environment. The base dependencies are installed automatically; the `all_ds` (data sources) and `dev` (development tools, including `pre-commit`) groups are added with `--group`. For LDAP development, also add `--group ldap3`.
 
 ```
-(redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
-(redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
-(redashvenv1) $ pip3 install poetry && poetry install --only main,all_ds,dev
-(redashvenv1) $ pre-commit install
+(.venv) $ pip3 install wheel  # "wheel" needs to be installed by itself first
+(.venv) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
+(.venv) $ pip3 install uv==0.11.6
+(.venv) $ uv sync --no-default-groups --group all_ds --group dev
+(.venv) $ pre-commit install
 ```
 
 ## Install Poetry 1.8.5 (Optional) Redash < 25.1.0

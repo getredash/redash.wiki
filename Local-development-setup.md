@@ -149,34 +149,36 @@ $ sudo apt install -y --no-install-recommends default-libmysqlclient-dev freetds
     python3-dev libkrb5-dev libsasl2-dev libsasl2-modules-gssapi-mit libssl-dev unixodbc-dev xmlsec1
 ```
 
-Then create a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system:
+Then create a Python virtual environment, for safely installing Python libraries without affecting Python on the rest of the system. Creating it as `.venv` in the project root lets `uv` find and use it automatically:
 
 ```
-$ python3 -m venv ~/redashvenv1
-$ source ~/redashvenv1/bin/activate
+$ python3 -m venv .venv
+$ source .venv/bin/activate
 ```
 
 When the Python virtual environment is active in your session, it changes the prompt to look like this:
 
 ```
-(redashvenv1) $
+(.venv) $
 ```
 
 With that done, install the rest of the Python dependencies:
 
 ```
-(redashvenv1) $ pip3 install wheel  # "wheel" needs to be installed by itself first
-(redashvenv1) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
-(redashvenv1) $ pip3 install poetry==2.1.4
-(redashvenv1) $ poetry install --only main,all_ds,dev
+(.venv) $ pip3 install wheel  # "wheel" needs to be installed by itself first
+(.venv) $ pip3 install --upgrade black ruff launchpadlib pip setuptools
+(.venv) $ pip3 install uv==0.11.6
+(.venv) $ uv sync --no-default-groups --group all_ds --group dev
 ```
+
+The project's base dependencies are installed automatically; the `all_ds` (data sources) and `dev` (development tools, including `pre-commit`) groups are added with `--group`. For LDAP development, also add `--group ldap3`.
 
 # Configuring Pre-commit
 
 Before committing changes to GitHub or creating a pull request, the source code needs to be checked and formatted for certain quality standards:
 
 ```
-(redashvenv1) $ make format
+(.venv) $ make format
 pre-commit run --all-files
 isort....................................................................Passed
 black....................................................................Passed
@@ -186,8 +188,8 @@ flake8...................................................................Passed
 Enabling Pre-commit check before commit.
 
 ```
-(redashvenv1) $ pre-commit install
-(redashvenv1) $ git commit -m 'Added xxx'
+(.venv) $ pre-commit install
+(.venv) $ git commit -m 'Added xxx'
 ```
 
 # Next step: [Testing](https://github.com/getredash/redash/wiki/Testing-your-changes)
